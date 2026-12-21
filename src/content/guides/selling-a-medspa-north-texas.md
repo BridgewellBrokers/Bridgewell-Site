@@ -8,10 +8,10 @@ updated: 2026-12-21
 draft: true
 shortAnswer: "Most North Texas medspas sell to one of two buyers: a provider who wants to own a practice, or an investor who will keep a manager and clinical team in place. The price comes down to three things: how much the business really earns, how much of that depends on you personally, and whether your providers and medical director stay after the sale. Most sales take about six months from listing to closing."
 facts:
-  - { label: Typical buyer, value: Provider-owner or investor }
+  - { label: Typical buyer, value: "Provider-owner or investor" }
   - { label: Typical price, value: "About 2–4× owner earnings for a single location" }
   - { label: Time to sell, value: "About 6 months" }
-  - { label: Top deal killer, value: Providers who leave }
+  - { label: Top deal killer, value: "Providers who leave" }
 faq:
   - q: Will my staff find out I'm selling?
     a: "Not if the sale is run properly. Public listings describe the business without naming it or its location, and buyers sign a confidentiality agreement for your business specifically before learning who you are. Tours can be scheduled after hours."
@@ -19,7 +19,6 @@ faq:
     a: "Expect to help with a transition. How long depends on how much the business relies on you. If you're the main injector, buyers will want a longer handoff, and planning for that before you list protects your price."
   - q: What does it cost to sell?
     a: No upfront fee. Our fee is a percentage of the sale price, paid at closing. If it doesn't sell, you owe nothing.
-story: "[One disguised story: the situation, what almost went wrong, how it closed, and the lesson for the next seller.]"
 sources: "Price ranges: CT Acquisitions, “How to Sell a MedSpa” (June 2026), which puts single-site medspas under $500,000 in owner earnings at roughly 2–4× and larger single locations at 3.5–6×; Sofer Advisors (August 2026), which cites 3–5× for owner-run medspas; Main Street Index (October 2026), which found a median asking multiple of 2.92× across 164 U.S. medspa listings (asking prices, not sale prices). Time to sell reflects our own experience."
 related:
   - { label: What North Texas businesses sell for, href: /notes/what-north-texas-businesses-sell-for/ }

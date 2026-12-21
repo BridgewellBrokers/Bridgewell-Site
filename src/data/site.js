@@ -43,12 +43,30 @@ export const BROKERS = [
 ];
 
 export const INDUSTRIES = [
-  { name: 'Medspa', slug: 'selling-a-medspa-north-texas' },
-  { name: 'IV therapy clinic', slug: 'selling-an-iv-therapy-clinic-north-texas' },
-  { name: 'Restaurant or pizzeria', slug: 'selling-a-restaurant-north-texas' },
-  { name: 'Event venue', slug: 'selling-an-event-venue-north-texas' },
-  { name: 'Martial arts or fitness studio', slug: 'selling-a-fitness-studio-north-texas' },
-  { name: 'Smoke and vape shop', slug: 'selling-a-smoke-shop-north-texas' },
-  { name: 'Coffee shop', slug: 'selling-a-coffee-shop-north-texas' },
-  { name: 'Car wash', slug: 'selling-a-car-wash-north-texas' },
+  // featured: shown in the home page "What are you selling?" list
+  { name: 'Medspa', slug: 'selling-a-medspa-north-texas', group: 'Health and beauty', featured: true },
+  { name: 'IV therapy clinic', slug: 'selling-an-iv-therapy-clinic-north-texas', group: 'Health and beauty', featured: true },
+  { name: 'Salon suites', slug: 'selling-a-salon-suite-business-north-texas', group: 'Health and beauty', featured: true },
+  { name: 'Restaurant or pizzeria', slug: 'selling-a-restaurant-north-texas', group: 'Food and hospitality', featured: true },
+  { name: 'Coffee shop', slug: 'selling-a-coffee-shop-north-texas', group: 'Food and hospitality', featured: true },
+  { name: 'Event venue', slug: 'selling-an-event-venue-north-texas', group: 'Food and hospitality', featured: true },
+  { name: 'Martial arts or fitness studio', slug: 'selling-a-fitness-studio-north-texas', group: 'Health and beauty', featured: true },
+  { name: 'Smoke and vape shop', slug: 'selling-a-smoke-shop-north-texas', group: 'Retail', featured: true },
+  { name: 'Car wash', slug: 'selling-a-car-wash-north-texas', group: 'Automotive', featured: true },
+  { name: 'HVAC company', slug: 'selling-an-hvac-business-north-texas', group: 'Home and trade services', featured: true },
+  { name: 'Plumbing company', slug: 'selling-a-plumbing-business-north-texas', group: 'Home and trade services' },
+  { name: 'Electrical or mechanical contractor', slug: 'selling-an-electrical-contractor-north-texas', group: 'Home and trade services' },
+  { name: 'Landscaping or lawn care', slug: 'selling-a-landscaping-business-north-texas', group: 'Home and trade services' },
+  { name: 'Pest control', slug: 'selling-a-pest-control-business-north-texas', group: 'Home and trade services' },
+  { name: 'Commercial cleaning or janitorial', slug: 'selling-a-cleaning-business-north-texas', group: 'Home and trade services' },
+  { name: 'Construction company', slug: 'selling-a-construction-company-north-texas', group: 'Home and trade services' },
+  { name: 'Auto repair shop', slug: 'selling-an-auto-repair-shop-north-texas', group: 'Automotive' },
+  { name: 'Gas station or convenience store', slug: 'selling-a-gas-station-north-texas', group: 'Automotive' },
+  { name: 'Liquor store', slug: 'selling-a-liquor-store-north-texas', group: 'Retail' },
+  { name: 'Laundromat', slug: 'selling-a-laundromat-north-texas', group: 'Retail' },
+  { name: 'Manufacturing company', slug: 'selling-a-manufacturing-business-north-texas', group: 'Industrial' },
+  { name: 'Wholesale or distribution company', slug: 'selling-a-distribution-business-north-texas', group: 'Industrial' },
+  { name: 'Trucking company', slug: 'selling-a-trucking-company-north-texas', group: 'Industrial' },
 ];
+
+export const INDUSTRY_GROUPS = ['Home and trade services', 'Industrial', 'Automotive', 'Health and beauty', 'Food and hospitality', 'Retail'];

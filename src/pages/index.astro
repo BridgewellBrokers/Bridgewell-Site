@@ -41,7 +41,7 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
         <p class="finder-title" id="finder-title">What are you selling?</p>
         <p>Straight answers for your industry: what buyers pay, what kills deals, and how long it takes.</p>
         <ul>
-          {INDUSTRIES.map((i) => (
+          {INDUSTRIES.filter((i) => i.featured).map((i) => (
             <li>{live.has(i.slug)
               ? <a href={`/guides/${i.slug}/`}><span>{i.name}</span><span>Guide →</span></a>
               : <a href="/contact/"><span>{i.name}</span><span>Ask us →</span></a>}</li>

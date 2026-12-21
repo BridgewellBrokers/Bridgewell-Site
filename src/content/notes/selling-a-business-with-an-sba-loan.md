@@ -22,7 +22,7 @@ Read your loan documents for a **personal guarantee**. If the loan is in the com
 3. **Sell and repay the loan at closing.** With the lender's approval, sale proceeds pay down the loan and the lender releases its claim on the assets. This is usually the cleanest handoff.
 4. **Operate until the lease ends, then close.** Continue making payments, and when the lease expires, work with the lender to sell the equipment and wind things down.
 5. **Negotiate the remaining balance after closing.** Once a business has closed and its assets are sold, a lender will sometimes accept a reduced payoff on what remains.
-6. **Ask for relief now.** The SBA has offered hardship programs that temporarily reduce payments. [Confirm current program terms before publishing.] Asking also shows the lender you're working with them, which helps whatever you decide next.
+6. **Ask for relief now.** If you have a COVID-era disaster loan, the SBA lets eligible borrowers cut payments in half for six months, once every five years. Interest keeps accruing, so it buys time rather than reducing what you owe. Asking also shows the lender you're working with them, which helps whatever you decide next.
 
 Often the simplest answer is a buyer already close to the business, such as a key employee or someone in the industry, who can take it over gradually with little cash down.
 

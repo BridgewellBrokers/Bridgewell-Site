@@ -92,7 +92,7 @@ const schema = [
           </div>
         </nav>
         <div class="aside-cta">
-          <h2>What is your {d.industry.toLowerCase()} worth to both kinds of buyer?</h2>
+          <h2>What is your {/^[A-Z]{2}/.test(d.industry) ? d.industry : d.industry.charAt(0).toLowerCase() + d.industry.slice(1)} worth to both kinds of buyer?</h2>
           <p>A confidential valuation from brokers who have owned businesses themselves.</p>
           <a href="/valuation/">Get a valuation</a>
         </div>

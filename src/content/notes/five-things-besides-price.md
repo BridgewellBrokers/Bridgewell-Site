@@ -1,32 +1,32 @@
 ---
 title: Five things besides price that decide whether your business sells
-description: Many listed businesses never sell. Beyond price, these five things decide whether yours does - your reason for selling, your financial story, curb appeal, confidentiality and deal fatigue.
+description: Price brings buyers to the table. These five things decide whether the deal closes - your reason for selling, your financial story, curb appeal, confidentiality and deal fatigue.
 author: brian-martin
-date: 2026-12-21
+date: 2026-04-07
 topic: Selling
 draft: true
 ---
 
-**The short answer:** Price gets the phone to ring, but these five things get the deal closed: a believable reason for selling, a clean financial story, a business you're visibly proud of, a sale nobody hears about too early, and the stamina to survive the scare every deal seems to have.
+**The short answer:** Price brings buyers in. What gets a deal closed is a believable reason for selling, a clear financial story, a business you're visibly proud of, a sale that stays confidential, and the patience to get through the scare that nearly every deal has.
 
-Here's a truth nobody likes to hear: a lot of businesses that go up for sale never sell. This isn't like selling a house, where there's always some price that's low enough. It's entirely possible to do all the work and never find a buyer. So beyond the asking price, here's what I'd focus on.
+Selling a business isn't like selling a house, where some price is always low enough. Plenty of businesses are listed and never sell. Beyond the asking price, these are the five things I watch most closely.
 
-## 1. Your answer to "Why are you selling?"
+## 1. A believable reason for selling
 
-It's one of the first questions every buyer asks, and your answer tells them a lot about your character. "I'm ready for a new challenge" is fine. So is "I'm burned out," as long as you can say what that means for you specifically. Be honest. And if the honest answer won't help you, say less; people fill silence on their own.
+"Why are you selling?" is one of the first questions every buyer asks, and the answer tells them a lot about the owner. Wanting a new challenge is a perfectly good reason. So is burnout, if you can explain specifically what that means for you. Honesty builds the trust a deal runs on. If the full story doesn't help you, keep the answer short rather than inventing a better one.
 
 ## 2. A financial story a stranger can follow
 
-If I had a nickel for every owner who hadn't looked at their own profit-and-loss statement in years, I could buy three shrimp tacos. Buyers won't take your word for it, and they can't make sense of a pile of bank statements. Clean, accurate financials that tell your business's story are often the best money you'll spend before a sale. Your tax returns matter just as much, because they decide what a bank will lend.
+Many owners haven't looked closely at their own profit-and-loss statement in years. Buyers won't take your word for the numbers, and they can't make sense of a stack of bank statements. Clean, accurate financials that tell the business's story are often the best money you'll spend before a sale. Your tax returns matter just as much, because they determine what a bank will lend. ([More on that here](/notes/your-tax-return-is-your-price-tag/).)
 
 ## 3. Curb appeal
 
-You've stopped noticing the cracked sign. Buyers won't. People want to own something they can be proud to show their family, and a tired-looking business makes them wonder whether the owner is milking it on the way out. Fix the sign, clear the clutter, organize the files. The same goes for your website and online reviews.
+Owners stop seeing the cracked sign or the cluttered back room. Buyers don't. People want to own something they can be proud of, and a tired-looking business makes them wonder whether the owner has stopped investing. Fix what's visibly broken, clear the clutter and organize the files, including your website and online reviews.
 
 ## 4. Confidentiality
 
-If employees, customers or competitors hear about the sale too early, you can lose people and leverage at the same time. Keep it quiet until the deal is done. ([More on that here](/notes/should-you-tell-employees-youre-selling/).)
+If employees, customers or competitors learn about the sale too early, you can lose key people and negotiating leverage at the same time. ([More on that here](/notes/should-you-tell-employees-youre-selling/).)
 
 ## 5. Deal fatigue
 
-Even good businesses can take six months or more to sell, and almost every deal has a moment where it nearly falls apart. I've seen a buyer ask for a price cut after one soft season; the seller agreed, and the buyer walked anyway, because the request was really a polite exit. Expect a scare like that. Owners who know it's coming are far more likely to make it to closing.
+Most sales take around six months, and nearly every one has a moment when it seems about to fall apart. I once watched a buyer ask for a price reduction after a soft quarter. The seller agreed, and the buyer walked away anyway; the request had been a polite way out. Owners who expect a moment like that are far more likely to reach closing.

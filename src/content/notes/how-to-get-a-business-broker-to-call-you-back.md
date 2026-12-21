@@ -1,36 +1,36 @@
 ---
 title: How to get a business broker to call you back
-description: Buying your first business? Here's why brokers don't call every buyer back, and four ways to become the buyer they want to work with.
+description: Buying your first business? Why brokers don't return every inquiry, and four habits that make you the buyer they want to work with.
 author: brian-martin
-date: 2026-12-21
+date: 2026-09-01
 topic: Buyers
 draft: true
 ---
 
-**The short answer:** Brokers get far more inquiries than serious buyers, so they're trying to tell the two apart fast. Follow up like it's your job, be honest about your money, inquire on fewer listings with more conviction, and read the information you're sent before asking questions. Do those four things and you'll stand out from almost everyone else in a broker's inbox.
+**The short answer:** Brokers receive far more inquiries than they have serious buyers, so they're trying to tell the two apart quickly. Follow up consistently, be specific about your finances, inquire on fewer listings with more conviction, and read what you're sent before asking questions. Those four habits will set you apart from most of a broker's inbox.
 
-So you got inspired to buy a business. You've been emailing brokers and scrolling listings for weeks, and nobody calls you back. Here's what's happening on our side of the fence.
+Many first-time buyers spend weeks emailing brokers and hear very little back. Here is what that looks like from the broker's side.
 
-You may be the only person you know who's trying to buy a business. But a broker hears from a lot of would-be buyers for every listing, and plenty of them are dreaming more than buying. Every inquiry is a guess: serious buyer, or someone hoping to buy a business with fourteen dollars and a stick of gum? Here's how to make the guess easy.
+For every listing, a broker hears from a long list of interested people, and only a few are ready and able to buy. Each new inquiry is a judgment call about which kind it is. These habits make the call easy.
 
-## 1. Treat your search like a job
+## 1. Treat the search like a job
 
-Clicking "inquire" is raising your hand, not starting the process. Keep a spreadsheet of every business you're looking at and follow up until you get a yes or a no. Call twice in the same week on different days and send an email. That alone puts you ahead of most buyers.
+Clicking "inquire" signals interest; it doesn't start a process. Keep a spreadsheet of every business you're considering and follow up until you get a clear yes or no. A phone call on two different days in the same week, plus a follow-up email, puts you ahead of most buyers.
 
-When a broker sends you paperwork, just do it. Some of that friction is on purpose. Buying a business is hard, messy and stressful; if the first form is too much, the rest will be too.
+When a broker sends paperwork, complete it promptly. Some of that friction is deliberate. Buying a business is demanding, and the early steps show whether a buyer is ready for the rest.
 
-## 2. Be honest about your money
+## 2. Be specific about your money
 
-Don't say you have "enough." Say a number. If you have $10,000, say $10,000. A broker can help a buyer who's honest, and can't help one who surprises the seller later with an all-financed offer after saying money was no problem.
+"Enough" isn't an answer. Give a number, even a modest one. A broker can help a buyer who is candid, and can't help one who surprises the seller later with an offer that depends entirely on seller financing.
 
-Remember that your down payment usually has to cover closing costs and the broker's fee. If you're counting on investors who aren't close friends or family, say so up front, and expect questions.
+Remember that your down payment often needs to cover closing costs and fees too. If you're relying on investors outside your close friends and family, say so early.
 
 ## 3. Inquire with intention
 
-Think about a listing for an hour before you inquire. Do you really want employees? Can you sleep at night owning a restaurant with $12,000 a month in rent? Brokers remember the buyer who inquires on everything, and it reads as no conviction at all.
+Spend some time with a listing before you inquire. Do you want to manage employees? Would you sleep well owning a restaurant with $12,000 a month in rent? Brokers notice buyers who inquire on everything, and it reads as a lack of conviction.
 
 ## 4. Read before you ask
 
-Read the information package you're sent. A good question shows you did: "Will the seller be able to verify the advertised income?" is a good question. "Please verify all the income" isn't one, because verifying numbers is what due diligence is for, after an offer is accepted.
+Read the information package before asking questions. Good questions show the work: "Will the seller be able to verify the advertised income?" is a good question. "Please verify all the income" belongs in due diligence, after an offer is accepted.
 
-And if the seller doesn't know every answer? In a small business, that's normal. Sometimes it's even good news: an owner who's lost track of the details may be leaving money on the table for the next owner to find.
+And if a small-business owner can't answer every question right away, that's normal. Sometimes it's an opportunity: an owner who has lost track of the details may be leaving room for the next owner to improve the business.

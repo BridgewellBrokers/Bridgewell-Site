@@ -1,31 +1,31 @@
 ---
 title: Should you tell your employees you're selling?
-description: Why business owners should keep a sale confidential from employees, even loyal ones, and how word getting out can lower your price or kill the deal.
+description: Why business owners should keep a sale confidential from employees, even loyal ones, and how word getting out can lower your price or end the deal.
 author: brian-martin
-date: 2026-12-21
+date: 2026-07-14
 topic: Confidentiality
 draft: true
 ---
 
-**The short answer:** Not until the deal is done, or very nearly done. Employees who hear their workplace is for sale tend to start looking for other jobs, and losing key people mid-sale lowers your price or kills the deal. Keep it quiet, including from your most loyal people.
+**The short answer:** Not until the deal is done, or very nearly done. Employees who learn their workplace is for sale often start looking for other jobs, and losing key people mid-sale can lower your price or end the deal. That applies to your most loyal people too.
 
-I've watched deals die because employees left during the process. It's not that they're disloyal. Employees are, by nature, more risk-averse than owners; that's part of why they chose a paycheck. Change is scary, and the news that the business is for sale can send your best people quietly updating their résumés.
+I've seen deals fall apart because employees left during the process. That isn't disloyalty. Most employees value stability, which is part of why they chose a paycheck over ownership. Uncertainty about a new owner is enough to send good people looking.
 
-When they go, they take knowledge with them: how the equipment really works, which customers need a phone call, where the bodies are buried. The business is worth less to a buyer without them.
+When they leave, they take knowledge a buyer is counting on: how the equipment really works, which customers need special attention, how the business actually runs day to day. Without them, the business is worth less.
 
-## "But what about Bertha?"
+## The long-time employee
 
-Every owner has a Bertha. She's been there since day one, she knows everything, and she'll feel betrayed if she finds out you didn't tell her.
+Most owners have someone who has been there from the beginning and would be hurt not to be told. These are real relationships, and the instinct to be open with them is a good one.
 
-I get it. These are real relationships. But you and Bertha have very different things at stake. She's risking a job she could replace. You're risking your life's work, probably your largest single investment, with consequences for your family for years.
+But the stakes aren't equal. Your employee is risking a job. You're risking what is probably your largest investment, with consequences for your family for years. Even a trusted person may share the news with someone they trust, and it travels from there.
 
-And news travels. If you tell Bertha, she may tell one person she trusts just as much, and so on. There's also a harder truth: not every business that's listed sells. If yours doesn't, how do you explain the last six months to the team?
+There's a practical concern as well. Not every listed business sells. If yours doesn't, you'd rather not have spent months explaining an uncertain future to your team.
 
-## How to keep it quiet
+## How to keep a sale confidential
 
-- **Advertise anonymously.** Public listings should describe the business without naming it or giving away its location.
-- **Make buyers sign a confidentiality agreement** for your business specifically before they learn its name. Agreements that try to cover everything are harder to enforce.
-- **Show the business after hours** or present buyers as consultants, vendors or "a friend in the industry."
-- **Plan the announcement.** When it's time, tell key employees together with the buyer, with a clear message about their future. That's when loyalty works in your favor.
+- **Advertise anonymously.** Public listings should describe the business without naming it or revealing its location.
+- **Require a confidentiality agreement for your business specifically** before any buyer learns its name. Narrow, specific agreements are easier to enforce than broad ones.
+- **Arrange visits carefully.** Schedule tours after hours, or introduce buyers in a way that doesn't raise questions.
+- **Plan the announcement.** When the time comes, tell key employees together with the new owner, with a clear message about their future. That's when their loyalty works in everyone's favor.
 
-Confidentiality is one of the reasons a good sale process feels slow. It's also one of the reasons it works.
+Confidentiality is part of why a well-run sale can feel slow. It's also a large part of why it works.

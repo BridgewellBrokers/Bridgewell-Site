@@ -184,6 +184,10 @@ input, select, textarea, button { font: inherit; }
 .prose p, .prose li { font-size: 19px; line-height: 1.7; color: #22282F; }
 .prose h2 { font-family: var(--display); font-weight: 800; font-size: 32px; line-height: 1.12; letter-spacing: -0.02em; margin: 56px 0 16px; }
 .prose h3 { font-family: var(--display); font-weight: 700; font-size: 21px; margin: 28px 0 8px; }
+.prose table { width: 100%; border-collapse: collapse; margin: 8px 0 28px; font-size: 17px; background: #fff; border: 1px solid var(--rule); }
+.prose th, .prose td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--rule-soft); }
+.prose th { font-family: var(--mono); font-size: 13px; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.prose td:last-child { font-family: var(--display); font-weight: 700; }
 .story { padding: 28px 32px; background: var(--night); color: var(--night-text); }
 .story .label { margin: 0 0 10px; font-family: var(--mono); font-size: 13px; color: var(--brass-light); }
 .story p { margin: 0; font-size: 18px; line-height: 1.65; color: var(--night-text); }

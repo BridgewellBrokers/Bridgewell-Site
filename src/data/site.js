@@ -5,8 +5,8 @@ export const SITE = {
   name: 'Bridgewell Brokers',
   url: 'https://bridgewellbrokers.com',
   email: 'team@bridgewellbrokers.com',
-  phone: '', // e.g. '(214) 555-0100'
-  address: { street: '', city: 'Dallas', region: 'TX', postal: '' },
+  phone: '214-695-1223',
+  address: { street: '7950 Legacy Dr, Suite 400', city: 'Plano', region: 'TX', postal: '75024' },
   areaServed: ['Dallas', 'Fort Worth', 'Plano', 'McKinney', 'Frisco', 'Arlington', 'North Texas'],
   memberships: ['International Business Brokers Association (IBBA)', 'M&A Source'],
 };

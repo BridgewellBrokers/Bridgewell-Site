@@ -1,0 +1,8 @@
+# Old WordPress addresses -> new pages (permanent)
+/sell-your-business      /sell/        301
+/sell-your-business/     /sell/        301
+/about-us-team           /about/       301
+/about-us-team/          /about/       301
+/contact                 /contact/     301
+/home                    /             301
+/home/                   /             301

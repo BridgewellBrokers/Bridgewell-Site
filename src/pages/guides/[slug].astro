@@ -1,0 +1,108 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { BROKERS, SITE } from '../../data/site.js';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((g) => ({ params: { slug: g.id }, props: { guide: g } }));
+}
+const { guide } = Astro.props;
+const d = guide.data;
+const { Content, headings } = await render(guide);
+const author = BROKERS.find((b) => b.slug === d.author);
+const reviewer = d.reviewer ? BROKERS.find((b) => b.slug === d.reviewer) : null;
+const url = `${SITE.url}/guides/${guide.id}/`;
+const updated = d.updated.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const toc = headings.filter((h) => h.depth === 2);
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: d.title,
+    description: d.description,
+    dateModified: d.updated.toISOString(),
+    author: { '@type': 'Person', '@id': `${SITE.url}/brokers/${author.slug}/#person`, name: author.name, url: `${SITE.url}/brokers/${author.slug}/` },
+    ...(reviewer ? { reviewedBy: { '@type': 'Person', name: reviewer.name } } : {}),
+    publisher: { '@id': `${SITE.url}/#org` },
+    mainEntityOfPage: url,
+    about: `Selling a ${d.industry} business in North Texas`,
+  },
+  ...(d.faq.length ? [{
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  }] : []),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Industry guides', item: SITE.url + '/guides/' },
+      { '@type': 'ListItem', position: 3, name: d.industry, item: url },
+    ],
+  },
+];
+---
+<Base title={d.title} description={d.description} type="article" draft={d.draft} schema={schema}>
+  <div class="wrap" style="padding-top:48px;padding-bottom:96px">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Industry guides</a> / {d.industry}</nav>
+    <div class="split" style="margin-top:28px;gap:64px">
+      <article class="main prose">
+        <h1 class="h1" style="font-size:clamp(40px,5vw,60px);line-height:1">{d.title}</h1>
+        <div class="byline">
+          <img src={author.photo} alt="" width="44" height="44">
+          <span>By <a href={`/brokers/${author.slug}/`}>{author.name}</a>, {author.title}</span>
+          {reviewer && <><span>·</span><span>Reviewed by {reviewer.name}</span></>}
+          <span>·</span><span>Updated <time datetime={d.updated.toISOString().slice(0, 10)}>{updated}</time></span>
+        </div>
+
+        <div class="answer">
+          <p class="eyebrow" style="margin:0 0 10px">The short answer</p>
+          <p>{d.shortAnswer}</p>
+        </div>
+
+        {d.facts.length > 0 && (
+          <dl class="facts">{d.facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
+        )}
+
+        <Content />
+
+        {d.story && (<>
+          <h2 id="story">A deal from our files</h2>
+          <div class="story"><p class="label">DETAILS CHANGED TO PROTECT THE CLIENT</p><p>{d.story}</p></div>
+        </>)}
+
+        {d.faq.length > 0 && (<>
+          <h2 id="faq">Questions sellers ask us</h2>
+          {d.faq.map((f) => <><h3>{f.q}</h3><p>{f.a}</p></>)}
+        </>)}
+
+        {d.sources && <div class="sources"><p class="eyebrow" style="color:var(--muted)">Sources and notes</p><p style="font-size:15px;margin:0">{d.sources}</p></div>}
+      </article>
+
+      <aside class="side side-stack" style="align-self:flex-start">
+        <nav class="aside-box" aria-label="On this page">
+          <p class="label">On this page</p>
+          <div class="aside-links">
+            {toc.map((h) => <a href={`#${h.slug}`} style="color:var(--ink);text-decoration:none">{h.text}</a>)}
+            {d.story && <a href="#story" style="color:var(--ink);text-decoration:none">A deal from our files</a>}
+            {d.faq.length > 0 && <a href="#faq" style="color:var(--ink);text-decoration:none">Questions sellers ask</a>}
+          </div>
+        </nav>
+        <div class="aside-cta">
+          <h2>What is your {d.industry.toLowerCase()} worth to both kinds of buyer?</h2>
+          <p>A confidential valuation from brokers who have owned businesses themselves.</p>
+          <a href="/valuation/">Get a valuation</a>
+        </div>
+        {d.related.length > 0 && (
+          <div class="aside-box" style="background:transparent">
+            <p class="label">Related</p>
+            <div class="aside-links">{d.related.map((r) => <a href={r.href}>{r.label}</a>)}</div>
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+</Base>

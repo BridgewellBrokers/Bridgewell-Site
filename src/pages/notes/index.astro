@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { BROKERS } from '../../data/site.js';
+const notes = (await getCollection('notes')).sort((a, b) => +b.data.date - +a.data.date);
+const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
+---
+<Base title="Deal Notes: weekly lessons from real business sales" description="One lesson a week from business sales in Dallas–Fort Worth, written by Bridgewell's brokers. Details always changed to protect clients.">
+  <section class="wrap section">
+    <p class="eyebrow">Deal Notes</p>
+    <h1 class="h1" style="max-width:900px">One lesson from this week's deals</h1>
+    <p class="lede" style="margin-top:24px">Short, practical notes from the deals we're working. Names and details are always changed to protect our clients.</p>
+    {notes.length
+      ? <div class="articles">{notes.map((n) => <a href={`/notes/${n.id}/`}><span class="meta">{n.data.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })} · {n.data.topic} · {nameOf(n.data.author)}</span><span class="t">{n.data.title}</span></a>)}</div>
+      : <p style="margin-top:48px;font-family:var(--display);font-weight:600">The first Deal Note is on its way.</p>}
+  </section>
+</Base>

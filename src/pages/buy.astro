@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactForm from '../components/ContactForm.astro';
+---
+<Base title="Buy a business in Dallas–Fort Worth" description="Looking to buy a business in North Texas? Tell us what you're looking for and how you'll fund it, and we'll send matching opportunities before they go public.">
+  <section class="wrap section">
+    <div class="split">
+      <div class="side">
+        <p class="eyebrow">Buy a business</p>
+        <h1 class="h1" style="font-size:clamp(40px,5vw,60px)">Find a business worth owning.</h1>
+        <p class="lede" style="margin-top:24px">Tell us what you're looking for, your budget and how you plan to fund it. Serious buyers hear about our listings first, often before they're advertised.</p>
+        <p style="margin-top:20px">Every listing requires a confidentiality agreement for that business before we share its name, location or financials. We'll ask about funds up front so we can match you to deals you can actually close.</p>
+      </div>
+      <div class="main"><ContactForm intent="Buy a business" /></div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { INDUSTRIES } from '../../data/site.js';
+const guides = await getCollection('guides');
+const byId = new Map(guides.map((g) => [g.id, g]));
+---
+<Base title="Industry guides: selling a business in North Texas" description="Straight answers for selling your kind of business in Dallas–Fort Worth: what buyers pay, what kills deals, and how long it takes.">
+  <section class="wrap section">
+    <p class="eyebrow">Industry guides</p>
+    <h1 class="h1" style="max-width:900px">Selling your kind of business in North Texas</h1>
+    <p class="lede" style="margin-top:24px">Each guide is written by a broker who has worked deals in that industry: what buyers pay, what they check first, and what kills deals.</p>
+    <div class="articles">
+      {INDUSTRIES.map((i) => {
+        const g = byId.get(i.slug);
+        return g
+          ? <a href={`/guides/${i.slug}/`}><span class="meta">{i.name}{g.data.draft ? ' · draft' : ''}</span><span class="t">{g.data.title}</span></a>
+          : <a href="/contact/"><span class="meta">{i.name} · guide coming soon</span><span class="t">Selling a {i.name.toLowerCase()}: ask us directly</span></a>;
+      })}
+    </div>
+  </section>
+</Base>

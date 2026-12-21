@@ -1,0 +1,30 @@
+---
+// Posts to the Cloudflare function in /functions/api/contact.js.
+// Spam layers: hidden honeypot field, a timestamp (too-fast = bot),
+// Cloudflare Turnstile (invisible check), and server-side filtering.
+const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
+interface Props { intent?: string }
+const { intent = 'Sell a business' } = Astro.props;
+const options = ['Sell a business', 'Buy a business', 'Get a valuation'];
+---
+<form class="contact-form" method="post" action="/api/contact">
+  <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+  <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+  <div class="field wide"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+  <div class="field"><label for="f-type">I want to</label>
+    <select id="f-type" name="intent">{options.map((o) => <option selected={o === intent}>{o}</option>)}</select>
+  </div>
+  <div class="field"><label for="f-rev">Yearly revenue</label>
+    <select id="f-rev" name="revenue"><option>Under $500k</option><option>$500k–$2M</option><option>$2M–$5M</option><option>Over $5M</option><option>Not sure</option></select>
+  </div>
+  <div class="field wide"><label for="f-msg">What kind of business, and where?</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+  <div class="hp" aria-hidden="true"><label for="f-company">Leave this empty</label><input id="f-company" name="company_website" type="text" tabindex="-1" autocomplete="off"></div>
+  <input type="hidden" name="ts" value="" data-ts>
+  {siteKey && <div class="cf-turnstile wide" data-sitekey={siteKey} data-appearance="interaction-only"></div>}
+  <button type="submit">Send confidentially</button>
+  <p class="note">Protected by an invisible spam check. No puzzles. We never share your information.</p>
+</form>
+{siteKey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+<script is:inline>
+  document.querySelectorAll('[data-ts]').forEach((el) => { el.value = String(Date.now()); });
+</script>

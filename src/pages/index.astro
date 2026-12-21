@@ -1,0 +1,190 @@
+---
+import Base from '../layouts/Base.astro';
+import BridgeBand from '../components/BridgeBand.astro';
+import ContactForm from '../components/ContactForm.astro';
+import { getCollection } from 'astro:content';
+import { BROKERS, INDUSTRIES, SITE } from '../data/site.js';
+
+const guides = await getCollection('guides');
+const live = new Set(guides.map((g) => g.id));
+const notes = (await getCollection('notes')).sort((a, b) => +b.data.date - +a.data.date).slice(0, 6);
+
+// Articles planned for the playbook; shown as "coming soon" until written.
+const planned = [
+  { topic: 'Valuation', author: 'Brian Martin', title: 'Why your tax returns undersell your business' },
+  { topic: 'Leases', author: 'Brian Martin', title: 'Your landlord can kill your sale: five lease clauses to check first' },
+  { topic: 'Financing', author: 'Mike Reibly', title: 'Will a bank lend on your business? What lenders check first' },
+  { topic: 'Confidentiality', author: 'Brian Martin', title: 'Selling without your staff finding out' },
+  { topic: 'Debt', author: 'Brian Martin', title: 'Selling a business that carries a disaster loan' },
+  { topic: 'Buyers', author: 'Mike Reibly', title: 'Buying your first business with a bank loan' },
+];
+const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
+---
+<Base title="Bridgewell Brokers | Sell Your Business in Dallas–Fort Worth" description="Business brokers in Dallas–Fort Worth. We sell North Texas businesses confidentially, to screened buyers, at a price both buyers and banks can defend. No upfront fee.">
+  <section class="wrap hero">
+    <div class="split">
+      <div class="main">
+        <p class="eyebrow">Business brokers · Dallas–Fort Worth</p>
+        <h1 class="h1">Sell your North Texas business at a number both buyers and banks can defend.</h1>
+        <p class="lede">We've started, bought and sold businesses ourselves. Now we sell yours: confidentially, to screened buyers, with no upfront fee. You pay only when it sells.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/valuation/">Get a confidential valuation</a>
+          <a class="btn btn-outline" href="#method">How we price a business</a>
+        </div>
+        <div class="proof">
+          <span>12 companies owned<br>between our two brokers</span>
+          <span>IBBA member ·<br>M&amp;A Source</span>
+          <span>No upfront fee.<br>Paid at closing.</span>
+        </div>
+      </div>
+      <aside class="side finder" aria-labelledby="finder-title">
+        <p class="finder-title" id="finder-title">What are you selling?</p>
+        <p>Straight answers for your industry: what buyers pay, what kills deals, and how long it takes.</p>
+        <ul>
+          {INDUSTRIES.map((i) => (
+            <li>{live.has(i.slug)
+              ? <a href={`/guides/${i.slug}/`}><span>{i.name}</span><span>Guide →</span></a>
+              : <a href="/contact/"><span>{i.name}</span><span>Ask us →</span></a>}</li>
+          ))}
+        </ul>
+        <a href="/guides/" style="display:inline-block;margin-top:16px;font-family:var(--display);font-weight:600;font-size:15px">See all industries</a>
+      </aside>
+    </div>
+  </section>
+
+  <BridgeBand />
+
+  <section id="method" class="wrap section">
+    <p class="eyebrow">Our method</p>
+    <h2 class="h2" style="max-width:860px">Two kinds of buyers, one defensible price.</h2>
+    <p class="lede" style="margin-top:20px">Most small businesses are priced for one buyer. We price yours so an owner-operator and an investor land near the same number. That doubles your buyer pool without discounting the price.</p>
+    <div class="method">
+      <div>
+        <p class="label">BUYER A</p>
+        <h3>The owner-operator</h3>
+        <p>Buys a job. Pays about 1–1.5× the business's discretionary earnings (everything it pays its owner).</p>
+        <p class="calc">$300k earnings × 1.5<br><strong>= $450k</strong></p>
+      </div>
+      <div>
+        <p class="label">BUYER B</p>
+        <h3>The absentee investor</h3>
+        <p>Hires a manager. Pays about 3× what's left after that manager's salary.</p>
+        <p class="calc">($300k − $150k manager) × 3<br><strong>= $450k</strong></p>
+      </div>
+      <div class="result">
+        <p class="label">THE RESULT</p>
+        <h3>Both buyers. Same price. More offers.</h3>
+        <p>Illustrative example. Your numbers come from your books, not your tax return, which usually understates what the business earns.</p>
+        <a href="/valuation/">Run your numbers →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="wrap section">
+      <div class="head-row">
+        <h2 class="h2" style="font-size:clamp(32px,4vw,44px)">How a sale actually goes</h2>
+        <p class="mono" style="margin:0;font-size:14px;color:var(--muted)">Typical listing to closing: about 6 months</p>
+      </div>
+      <ol class="steps">
+        <li><span class="n">01</span><h3>Valuation</h3><p>We read your real books and set a price both buyer types can finance.</p></li>
+        <li><span class="n">02</span><h3>Quiet marketing</h3><p>No name and no location until a buyer signs a confidentiality agreement for your deal alone.</p></li>
+        <li><span class="n">03</span><h3>Buyer screening</h3><p>We ask about funds and financing before you ever meet a buyer.</p></li>
+        <li><span class="n">04</span><h3>Offer and option period</h3><p>Usually two weeks for the buyer to inspect, with a lawyer-drafted agreement.</p></li>
+        <li><span class="n">05</span><h3>Closing</h3><p>A closing attorney we trust keeps it clean and economical for both sides.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section-night">
+    <div class="wrap section split">
+      <div class="side">
+        <p class="eyebrow">From our deal files</p>
+        <h2 class="h2">Why small business deals die</h2>
+        <p style="margin:20px 0 0;color:var(--night-muted)">Real situations from our deals. Names and details changed, always.</p>
+      </div>
+      <ol class="main killers">
+        <li><span class="n">01</span><div><h3>The landlord says no</h3><p>Some landlords demand a buyer worth $2M before they'll sign a lease. Check your lease before you list.</p></div></li>
+        <li><span class="n">02</span><div><h3>A government loan gets a vote</h3><p>A disaster loan can mean the lender must consent to the sale. Plan your exit around it.</p></div></li>
+        <li><span class="n">03</span><div><h3>The tax return undersells the business</h3><p>Years of maximized deductions can hide real earnings. We rebuild the true picture for buyers and banks.</p></div></li>
+        <li><span class="n">04</span><div><h3>The seller changes their mind</h3><p>Deciding why you're selling, before you list, is the best deal insurance there is.</p></div></li>
+        <li><span class="n">05</span><div><h3>Life happens mid-contract</h3><p>When an owner dies before closing, the business can go to probate. A succession plan protects your family and your buyer.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="head-row">
+      <div>
+        <p class="eyebrow">The seller's playbook</p>
+        <h2 class="h2" style="font-size:clamp(32px,4vw,44px)">We give the playbook away</h2>
+      </div>
+      <a href="/notes/" style="font-family:var(--display);font-weight:700">All articles →</a>
+    </div>
+    <div class="articles">
+      {notes.length
+        ? notes.map((n) => <a href={`/notes/${n.id}/`}><span class="meta">{n.data.topic} · {nameOf(n.data.author)}</span><span class="t">{n.data.title}</span></a>)
+        : planned.map((p) => <a href="/notes/"><span class="meta">{p.topic} · {p.author} · coming soon</span><span class="t">{p.title}</span></a>)}
+    </div>
+    <div class="tiles">
+      <div class="tile">
+        <p class="eyebrow" style="margin:0">Deal Notes · every week</p>
+        <h3>One lesson from this week's deals, in five minutes.</h3>
+        <form class="inline-form" method="post" action="/api/contact">
+          <label for="nl-email" class="sr-only">Email address</label>
+          <input id="nl-email" name="email" type="email" placeholder="you@business.com" required>
+          <input type="hidden" name="intent" value="Deal Notes subscription">
+          <input type="hidden" name="ts" value="" data-ts>
+          <div class="hp" aria-hidden="true"><input name="company_website" tabindex="-1" autocomplete="off"></div>
+          <button class="btn btn-dark" type="submit" style="font-size:16px;padding:14px 20px">Subscribe</button>
+        </form>
+      </div>
+      <div class="tile tile-alt">
+        <p class="eyebrow" style="margin:0;color:var(--brass)">Coming in 2027</p>
+        <h3>The North Texas Exit Report</h3>
+        <p>What local businesses actually sell for, by industry, and why deals fall apart. Data from our own deals, published once a year.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="wrap section">
+      <h2 class="h2" style="font-size:clamp(32px,4vw,44px)">Brokers who have sat in your chair</h2>
+      <div class="brokers">
+        {BROKERS.map((b) => (
+          <div class="broker">
+            <img src={b.photo} alt={`${b.name}, ${b.title}`} width="200" height="250" loading="lazy">
+            <div class="info">
+              <h3>{b.name}</h3>
+              <p class="role">{b.title}</p>
+              <p>{b.short}</p>
+              <a href={`/brokers/${b.slug}/`}>More about {b.name.split(' ')[0]} →</a>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div class="quotes">
+        <blockquote class="big"><p>“[Rajesh T.'s full review: closed despite a difficult landlord and buyer]”</p><cite>Rajesh T. · former business owner</cite></blockquote>
+        <div class="small">
+          <blockquote><p>“[Karen G.'s review: a quick, responsive sale]”</p><cite>Karen G. · former business owner</cite></blockquote>
+          <blockquote><p>“[Isaiah B.'s review: Brian helped him get a good deal]”</p><cite>Isaiah B. · business buyer</cite></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section-green">
+    <div class="wrap section split">
+      <div class="side">
+        <h2 class="h2">Start with a confidential conversation.</h2>
+        <p style="margin:20px 0 0;color:var(--green-tint)">No fee, no pressure, and nobody learns you're thinking about selling.</p>
+        <div class="promise">
+          <p class="label">OUR PROMISE</p>
+          <p>We never tell your story without your permission. Every example on this site is disguised or shared with consent.</p>
+        </div>
+        <p class="mono" style="margin:28px 0 0;font-size:15px;line-height:1.8">{SITE.phone && <>{SITE.phone}<br></>}<a href={`mailto:${SITE.email}`} style="color:#fff">{SITE.email}</a></p>
+      </div>
+      <div class="main"><ContactForm /></div>
+    </div>
+  </section>
+</Base>

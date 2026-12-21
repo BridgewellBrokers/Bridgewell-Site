@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { BROKERS, SITE } from '../../data/site.js';
+
+export function getStaticPaths() {
+  return BROKERS.map((b) => ({ params: { slug: b.slug }, props: { broker: b } }));
+}
+const { broker: b } = Astro.props;
+const guides = (await getCollection('guides')).filter((g) => g.data.author === b.slug);
+const notes = (await getCollection('notes')).filter((n) => n.data.author === b.slug);
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person', '@id': `${SITE.url}/brokers/${b.slug}/#person`, name: b.name, jobTitle: b.title,
+    image: SITE.url + b.photo, url: `${SITE.url}/brokers/${b.slug}/`,
+    worksFor: { '@id': `${SITE.url}/#org` },
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of North Texas' },
+    knowsAbout: b.knowsAbout,
+  },
+}];
+---
+<Base title={`${b.name}, ${b.title}`} description={`${b.name} is a ${b.title.toLowerCase()} at Bridgewell Brokers in Dallas–Fort Worth. ${b.short}`} schema={schema}>
+  <section class="wrap section">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/about/">About</a> / {b.name}</nav>
+    <div class="split" style="margin-top:32px">
+      <div class="side" style="flex:0 1 320px"><img src={b.photo} alt={`${b.name}, ${b.title}`} width="320" height="400" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%"></div>
+      <div class="main prose">
+        <p class="eyebrow">{b.title}</p>
+        <h1 class="h1">{b.name}</h1>
+        {b.bio.map((p) => <p>{p}</p>)}
+        <p><a class="btn btn-primary" href="/contact/" style="margin-top:12px">Talk to {b.name.split(' ')[0]} confidentially</a></p>
+        {(guides.length + notes.length) > 0 && (<>
+          <h2>Writing by {b.name.split(' ')[0]}</h2>
+          <div class="articles" style="margin-top:16px">
+            {guides.map((g) => <a href={`/guides/${g.id}/`}><span class="meta">Industry guide</span><span class="t">{g.data.title}</span></a>)}
+            {notes.map((n) => <a href={`/notes/${n.id}/`}><span class="meta">Deal Note</span><span class="t">{n.data.title}</span></a>)}
+          </div>
+        </>)}
+      </div>
+    </div>
+  </section>
+</Base>

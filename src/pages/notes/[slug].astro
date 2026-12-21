@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { BROKERS, SITE } from '../../data/site.js';
+
+export async function getStaticPaths() {
+  const notes = await getCollection('notes');
+  return notes.map((n) => ({ params: { slug: n.id }, props: { note: n } }));
+}
+const { note } = Astro.props;
+const d = note.data;
+const { Content } = await render(note);
+const author = BROKERS.find((b) => b.slug === d.author);
+const date = d.date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
+  datePublished: d.date.toISOString(),
+  author: { '@type': 'Person', '@id': `${SITE.url}/brokers/${author.slug}/#person`, name: author.name },
+  publisher: { '@id': `${SITE.url}/#org` }, mainEntityOfPage: `${SITE.url}/notes/${note.id}/`,
+}];
+---
+<Base title={d.title} description={d.description} type="article" draft={d.draft} schema={schema}>
+  <div class="wrap" style="padding-top:48px;padding-bottom:96px">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/notes/">Deal Notes</a></nav>
+    <article class="prose" style="margin-top:28px">
+      <p class="eyebrow">{d.topic}</p>
+      <h1 class="h1" style="font-size:clamp(36px,5vw,56px);line-height:1.02">{d.title}</h1>
+      <div class="byline">
+        <img src={author.photo} alt="" width="44" height="44">
+        <span>By <a href={`/brokers/${author.slug}/`}>{author.name}</a></span><span>·</span><time datetime={d.date.toISOString().slice(0, 10)}>{date}</time>
+      </div>
+      <Content />
+      <p class="sources">Details in this note are changed to protect our clients. <a href="/contact/">Talk to us confidentially</a>.</p>
+    </article>
+  </div>
+</Base>

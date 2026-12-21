@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactForm from '../components/ContactForm.astro';
+import { SITE } from '../data/site.js';
+---
+<Base title="Contact Bridgewell Brokers" description="Talk to a Dallas–Fort Worth business broker confidentially. No fee, no pressure, and nobody learns you're thinking about selling.">
+  <section class="section-green">
+    <div class="wrap section split">
+      <div class="side">
+        <h1 class="h2">Start with a confidential conversation.</h1>
+        <p style="margin:20px 0 0;color:var(--green-tint)">No fee, no pressure, and nobody learns you're thinking about selling.</p>
+        <div class="promise">
+          <p class="label">OUR PROMISE</p>
+          <p>We never tell your story without your permission. Every example on this site is disguised or shared with consent.</p>
+        </div>
+        <p class="mono" style="margin:28px 0 0;font-size:15px;line-height:1.8">{SITE.phone && <>{SITE.phone}<br></>}<a href={`mailto:${SITE.email}`} style="color:#fff">{SITE.email}</a></p>
+      </div>
+      <div class="main"><ContactForm /></div>
+    </div>
+  </section>
+</Base>

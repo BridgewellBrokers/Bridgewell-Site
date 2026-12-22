@@ -3,7 +3,6 @@ title: Selling a manufacturing company in North Texas
 industry: Manufacturing company
 description: What small manufacturing companies sell for, how customer concentration, equipment and key people affect value, and what buyers need to see.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Small manufacturing companies sell for about 3 times owner earnings on average, among the more consistent multiples on Main Street. Buyers pay for a diverse customer base, equipment in good condition, documented processes and a team that can run production without the owner. Strategic buyers in the same industry are often in the mix and may pay more."

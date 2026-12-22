@@ -3,7 +3,6 @@ title: Selling a restaurant in North Texas
 industry: Restaurant
 description: What North Texas restaurants and pizzerias sell for, how buyers value them, and why the lease, landlord and franchise terms decide so many restaurant deals.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Profitable restaurants usually sell for around 2 times owner earnings, to owner-operators who want to run the business themselves. Restaurants that aren't profitable can still sell, but usually as an asset sale: a buyer pays for the build-out and equipment to open their own concept. The lease, the landlord and any franchise or license terms decide more restaurant deals than the menu does."

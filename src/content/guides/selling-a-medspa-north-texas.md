@@ -3,7 +3,6 @@ title: Selling a medspa in North Texas
 industry: Medspa
 description: How North Texas medspas are valued and sold, what buyers check first, typical multiples, and what kills deals. From brokers who have worked both sides of medspa sales.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Most North Texas medspas sell to one of two buyers: a provider who wants to own a practice, or an investor who will keep a manager and clinical team in place. The price comes down to three things: how much the business really earns, how much of that depends on you personally, and whether your providers and medical director stay after the sale. Most sales take about six months from listing to closing."
@@ -50,7 +49,7 @@ For a multi-location business, buyers want monthly sales by location. It shows w
 
 Smaller, owner-run medspas usually sell on a multiple of owner earnings: what the business pays its owner before salary and loan payments. Published 2026 ranges put single-location medspas at roughly 2–4 times owner earnings, with larger, well-staffed locations reaching higher. Where yours falls depends on how dependent it is on you, how stable your providers are, and how much of your revenue repeats.
 
-We price for both likely buyers. A provider-owner can pay for the earnings because they'll do the clinical work themselves. An investor has to pay a provider and a manager first, then pays a higher multiple on what's left. Pricing so both arrive near the same number widens your pool of buyers.
+A provider-owner can pay for the earnings because they'll do the clinical work themselves. An investor has to pay a provider and a manager first. And an experienced aesthetics operator may look past thin profit to your revenue and client base, because they know how to run the business more efficiently. We value the business all three ways and price toward the highest.
 
 ## What kills medspa deals
 

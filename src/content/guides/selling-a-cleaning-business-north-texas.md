@@ -3,7 +3,6 @@ title: Selling a commercial cleaning or janitorial company in North Texas
 industry: Commercial cleaning or janitorial
 description: What cleaning and janitorial companies sell for, why written contracts and stable crews drive value, and what North Texas buyers check first.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Cleaning and janitorial companies typically sell for a little over 2 times owner earnings, and multiples have been rising. Buyers pay most for written commercial contracts with many different clients, supervisors who manage crews without the owner, and clean payroll records. A company that depends on a single building or client is much harder to sell."

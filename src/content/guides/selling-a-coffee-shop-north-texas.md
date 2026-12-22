@@ -3,7 +3,6 @@ title: Selling a coffee shop in North Texas
 industry: Coffee shop
 description: What coffee shops and cafes sell for, how buyers value them, and the lease and loan issues North Texas cafe owners should sort out before listing.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Coffee shops typically sell for about 2 times owner earnings, usually to an owner-operator who wants to run the shop themselves. Because most cafes are small, the lease and any outstanding loans often matter as much as the profit. A shop with a long lease, loyal regulars and a manager who can open without you is the easiest to sell."

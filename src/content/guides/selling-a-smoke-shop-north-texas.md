@@ -3,7 +3,6 @@ title: Selling a smoke and vape shop in North Texas
 industry: Smoke and vape shop
 description: What smoke and vape shops sell for, how inventory is handled in the deal, and the licensing and compliance questions North Texas buyers will ask.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Smoke and vape shops usually sell for about 2 times owner earnings, plus inventory. Inventory is typically counted and paid for separately at closing, at your cost. Buyers want clean sales records, a shop that's fully licensed and compliant, and a lease that will last. These shops tend to sell faster than most retail businesses."

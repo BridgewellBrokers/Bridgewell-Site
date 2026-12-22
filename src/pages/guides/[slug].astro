@@ -69,6 +69,16 @@ const schema = [
 
         <Content />
 
+        <h2 id="our-method">How we'd price yours</h2>
+        <p>We value every business three ways and advertise near the highest result:</p>
+        <ul>
+          <li><strong>As an owner-operator would,</strong> who buys a job and pays about 1–1.5 times what the business pays its owner.</li>
+          <li><strong>As an absentee investor would,</strong> who hires a manager and pays up to about 3 times what's left.</li>
+          <li><strong>As an industry insider would,</strong> who pays a share of revenue because they know how to run the business more efficiently.</li>
+        </ul>
+        <p>Whichever method gives the highest value tells us who to look for. If it's the revenue method, the best buyer is usually someone already in your industry. <a href="/notes/three-ways-to-value-a-small-business/">More on the three methods</a>.</p>
+        <p>Most sales take about six months from listing to closing. Our agreements run a year, because not every deal closes on schedule or with the first buyer.</p>
+
         {d.story && (<>
           <h2 id="story">A deal from our files</h2>
           <div class="story"><p class="label">DETAILS CHANGED TO PROTECT THE CLIENT</p><p>{d.story}</p></div>
@@ -92,8 +102,8 @@ const schema = [
           </div>
         </nav>
         <div class="aside-cta">
-          <h2>What is your {/^[A-Z]{2}/.test(d.industry) ? d.industry : d.industry.charAt(0).toLowerCase() + d.industry.slice(1)} worth to both kinds of buyer?</h2>
-          <p>A confidential valuation from brokers who have owned businesses themselves.</p>
+          <h2>What is your {/^[A-Z]{2}/.test(d.industry) ? d.industry : d.industry.charAt(0).toLowerCase() + d.industry.slice(1)} worth to the right buyer?</h2>
+          <p>We value it three ways and price at the highest. Confidential, no cost.</p>
           <a href="/valuation/">Get a valuation</a>
         </div>
         {d.related.length > 0 && (

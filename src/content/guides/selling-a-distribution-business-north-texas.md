@@ -3,7 +3,6 @@ title: Selling a wholesale or distribution company in North Texas
 industry: Wholesale or distribution company
 description: What wholesale, distribution and logistics companies sell for, why supplier and customer relationships drive value, and what buyers need to see.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Wholesale and distribution companies typically sell for close to 3 times owner earnings. Buyers pay for durable supplier relationships, a diverse customer base, good inventory control and a warehouse that's well used under a sound lease. In logistics businesses, buyers will separate revenue that just passes through to carriers from the fees you actually earn."

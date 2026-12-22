@@ -3,7 +3,6 @@ title: Selling a plumbing company in North Texas
 industry: Plumbing company
 description: What plumbing companies sell for, how licensing, technicians and service mix affect value, and what North Texas buyers look for first.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Plumbing companies typically sell for about 2.5 times owner earnings. Buyers pay most for service and repair work from a broad customer base, licensed plumbers who stay with the company, and an office that runs scheduling and dispatch without the owner. Companies that depend on one homebuilder or on the owner's license sell for less."

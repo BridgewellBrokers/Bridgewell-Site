@@ -3,7 +3,6 @@ title: Selling an HVAC company in North Texas
 industry: HVAC company
 description: What HVAC companies sell for, why service agreements and technicians drive the price, and what buyers, including private equity-backed groups, look for in North Texas.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "HVAC companies typically sell for about 2.5 to 3 times owner earnings, and well-run companies with managers in place attract investors and larger groups that pay more. Buyers pay for recurring maintenance agreements, a team of licensed technicians who stay, and a business that books and dispatches work without the owner. North Texas heat keeps demand steady, which buyers like."

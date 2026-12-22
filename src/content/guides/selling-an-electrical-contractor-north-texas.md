@@ -3,7 +3,6 @@ title: Selling an electrical or mechanical contractor in North Texas
 industry: Electrical or mechanical contractor
 description: What electrical and mechanical contracting companies sell for, why backlog, licensing and customer mix drive value, and why these sales take longer.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Electrical and mechanical contractors typically sell for about 2.5 to 3 times owner earnings, and they take longer to sell than most businesses because buyers need to understand backlog, bonding and licensing. The strongest companies have a mix of service and project work, a deep bench of licensed people and customers spread across many general contractors or facilities."

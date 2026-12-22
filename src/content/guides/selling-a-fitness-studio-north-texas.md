@@ -3,7 +3,6 @@ title: Selling a martial arts school or fitness studio in North Texas
 industry: Martial arts or fitness studio
 description: What martial arts schools, gyms and fitness studios sell for, why recurring memberships and instructors drive the price, and what buyers check first.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Gyms and studios sell for about 2 to 2.5 times owner earnings, and the biggest factor is whether the members stay after you leave. Buyers pay for recurring memberships on automatic billing, instructors who can teach without you, and a lease that will outlast the loan. A school built around the owner as head instructor sells for less unless there's a clear plan to hand off the classes."

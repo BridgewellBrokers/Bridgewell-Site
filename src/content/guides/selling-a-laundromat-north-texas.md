@@ -3,7 +3,6 @@ title: Selling a laundromat in North Texas
 industry: Laundromat
 description: What laundromats sell for, why the lease and equipment age drive value, and why investors pay some of the highest multiples on Main Street for them.
 author: brian-martin
-reviewer: mike-reibly
 updated: 2026-12-21
 draft: true
 shortAnswer: "Laundromats sell for some of the highest multiples on Main Street, around 3.5 times owner earnings, because they need little owner time and attract investors. Buyers focus on the lease, which should run as long as the loan, the age and condition of the machines, and utility costs. Wash-and-fold and commercial accounts add value."

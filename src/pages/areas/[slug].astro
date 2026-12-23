@@ -1,0 +1,97 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { BROKERS, INDUSTRIES, SITE } from '../../data/site.js';
+
+export async function getStaticPaths() {
+  const areas = await getCollection('areas');
+  return areas.map((a) => ({ params: { slug: a.id }, props: { area: a } }));
+}
+const { area } = Astro.props;
+const d = area.data;
+const { Content } = await render(area);
+const author = BROKERS.find((b) => b.slug === d.author);
+const url = `${SITE.url}/areas/${area.id}/`;
+const updated = d.updated.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const guides = await getCollection('guides');
+const featured = d.industries
+  .map((slug) => ({ guide: guides.find((g) => g.id === slug), industry: INDUSTRIES.find((i) => i.slug === slug) }))
+  .filter((f) => f.guide && f.industry && !f.guide.data.draft);
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: d.title,
+    serviceType: 'Business brokerage',
+    description: d.description,
+    provider: { '@id': `${SITE.url}/#org` },
+    areaServed: d.cities.map((name) => ({ '@type': 'Place', name })),
+    url,
+  },
+  ...(d.faq.length ? [{
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  }] : []),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: d.title, item: url },
+    ],
+  },
+];
+---
+<Base title={d.title} description={d.description} draft={d.draft} schema={schema}>
+  <div class="wrap" style="padding-top:48px;padding-bottom:96px">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / {d.title}</nav>
+    <div class="split" style="margin-top:28px;gap:64px">
+      <article class="main prose">
+        <h1 class="h1" style="font-size:clamp(40px,5vw,60px);line-height:1">{d.title}</h1>
+        <div class="byline">
+          <img src={author.photo} alt="" width="44" height="44">
+          <span>By <a href={`/brokers/${author.slug}/`}>{author.name}</a>, {author.title}</span>
+          <span>Updated <time datetime={d.updated.toISOString().slice(0, 10)}>{updated}</time></span>
+        </div>
+
+        <div class="answer">
+          <p class="eyebrow" style="margin:0 0 10px">The short answer</p>
+          <p>{d.shortAnswer}</p>
+        </div>
+
+        <Content />
+
+        {featured.length > 0 && (<>
+          <h2 id="industries">Guides for businesses we often see in {d.place}</h2>
+          <ul>{featured.map((f) => <li><a href={`/guides/${f.guide.id}/`}>{f.guide.data.title}</a></li>)}</ul>
+          <p>Don't see yours? <a href="/guides/">All industry guides</a>.</p>
+        </>)}
+
+        <h2 id="our-method">How we'd price your business</h2>
+        <p>We value every business three ways: as an owner-operator, an absentee investor and an industry insider would. We advertise near the highest of the three and market to the buyer it points to. <a href="/notes/three-ways-to-value-a-small-business/">How the three methods work</a>.</p>
+        <p>Most sales take about six months from listing to closing. Our agreements run a year. There's no upfront fee; we're paid at closing.</p>
+
+        {d.faq.length > 0 && (<>
+          <h2 id="faq">Questions owners in {d.place} ask us</h2>
+          {d.faq.map((f) => <><h3>{f.q}</h3><p>{f.a}</p></>)}
+        </>)}
+
+        {d.cities.length > 0 && <p style="margin-top:40px;font-size:16px;color:var(--muted)">This page covers {d.cities.join(', ')}.</p>}
+      </article>
+
+      <aside class="side side-stack" style="align-self:flex-start">
+        <div class="aside-cta">
+          <h2>Thinking about selling a business in {d.place}?</h2>
+          <p>Start with a confidential valuation. No cost, no obligation.</p>
+          <a href="/valuation/">Get a valuation</a>
+        </div>
+        <div class="aside-box">
+          <p class="label">Our office</p>
+          <p style="margin:0;font-size:16px;line-height:1.6">{SITE.address.street}<br>{SITE.address.city}, {SITE.address.region} {SITE.address.postal}<br><a href={`tel:${SITE.phone.replace(/[^\d+]/g, '')}`}>{SITE.phone}</a></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</Base>

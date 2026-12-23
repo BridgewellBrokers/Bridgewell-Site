@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, existsSync } from 'node:fs';
 
 // Pages marked `draft: true` stay out of the sitemap (they also carry noindex).
 const draftPaths = [];
-for (const [dir, base] of [['guides', '/guides/'], ['notes', '/notes/']]) {
+for (const [dir, base] of [['guides', '/guides/'], ['notes', '/notes/'], ['areas', '/areas/']]) {
   const folder = `./src/content/${dir}`;
   if (!existsSync(folder)) continue;
   for (const f of readdirSync(folder).filter((n) => n.endsWith('.md'))) {

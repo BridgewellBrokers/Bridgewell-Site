@@ -27,6 +27,10 @@ const org = {
   ...(SITE.phone ? { telephone: SITE.phone } : {}),
   description: 'Business brokers in Dallas–Fort Worth helping owners sell small and mid-sized businesses confidentially, with no upfront fee.',
   logo: `${SITE.url}/favicon.svg`,
+  image: `${SITE.url}/images/share.png`,
+  serviceType: ['Business brokerage', 'Selling a small business', 'Business valuation', 'Buying a business'],
+  knowsAbout: ['Business valuation', 'Selling a small business', 'Small Business Administration loans', 'Confidential business sales', 'Seller financing'],
+  ...(SITE.sameAs.length ? { sameAs: SITE.sameAs } : {}),
   address: {
     '@type': 'PostalAddress',
     ...(SITE.address.street ? { streetAddress: SITE.address.street } : {}),
@@ -56,7 +60,13 @@ const blocks = [org, ...schema];
   <meta property="og:title" content={fullTitle}>
   <meta property="og:description" content={description}>
   <meta property="og:url" content={canonical}>
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content={`${SITE.url}/images/share.png`}>
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bridgewell Brokers, business brokers in Dallas–Fort Worth">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content={`${SITE.url}/images/share.png`}>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">

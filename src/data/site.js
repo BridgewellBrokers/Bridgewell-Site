@@ -7,8 +7,10 @@ export const SITE = {
   email: 'team@bridgewellbrokers.com',
   phone: '214-695-1223',
   address: { street: '7950 Legacy Dr, Suite 400', city: 'Plano', region: 'TX', postal: '75024' },
-  areaServed: ['Dallas', 'Fort Worth', 'Plano', 'McKinney', 'Frisco', 'Arlington', 'North Texas'],
+  areaServed: ['Dallas', 'Fort Worth', 'Plano', 'Frisco', 'McKinney', 'Allen', 'Richardson', 'Irving', 'Arlington', 'Denton', 'Collin County', 'Dallas County', 'Tarrant County', 'Denton County', 'North Texas'],
   memberships: ['International Business Brokers Association (IBBA)', 'M&A Source'],
+  // Your profiles elsewhere (Google Business Profile, LinkedIn, BizBuySell, IBBA). Search engines use these to tie the site to you.
+  sameAs: [],
 };
 
 export const BROKERS = [

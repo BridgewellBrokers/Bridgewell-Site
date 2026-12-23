@@ -1,5 +1,7 @@
 ---
 import { SITE } from '../data/site.js';
+import { getCollection } from 'astro:content';
+const areas = (await getCollection('areas')).filter((a) => !a.data.draft);
 ---
 <footer class="site-footer">
   <div class="wrap">
@@ -11,6 +13,7 @@ import { SITE } from '../data/site.js';
     <p class="footer-links">
       <a href="/sell/">Sell</a> <a href="/buy/">Buy</a> <a href="/valuation/">Valuation</a> <a href="/guides/">Industry guides</a>
       <a href="/notes/">Deal Notes</a> <a href="/about/">About</a> <a href="/contact/">Contact</a>
+      {areas.map((a) => <a href={`/areas/${a.id}/`}>{a.data.title}</a>)}
     </p>
     <p>Member, International Business Brokers Association<br>© {new Date().getFullYear()} {SITE.name}</p>
   </div>

@@ -45,7 +45,7 @@ const schema = [
   },
 ];
 ---
-<Base title={d.title} description={d.description} type="article" draft={d.draft} schema={schema}>
+<Base title={`${d.title.replace(/in North Texas$/, "in Dallas–Fort Worth")}: value, buyers, timeline`} description={d.description} type="article" draft={d.draft} schema={schema}>
   <div class="wrap" style="padding-top:48px;padding-bottom:96px">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Industry guides</a> / {d.industry}</nav>
     <div class="split" style="margin-top:28px;gap:64px">

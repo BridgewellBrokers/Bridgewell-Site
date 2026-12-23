@@ -37,4 +37,21 @@ const notes = defineCollection({
   }),
 });
 
-export const collections = { guides, notes };
+// Area pages: one per part of the metro we serve, in src/content/areas/.
+const areas = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/areas' }),
+  schema: z.object({
+    title: z.string(),
+    place: z.string(),                // short name used in headings and buttons
+    description: z.string(),
+    author: z.string().default('brian-martin'),
+    updated: z.coerce.date(),
+    draft: z.boolean().default(true),
+    shortAnswer: z.string(),
+    cities: z.array(z.string()).default([]),     // cities and counties this page covers
+    industries: z.array(z.string()).default([]), // guide slugs to feature
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+  }),
+});
+
+export const collections = { guides, notes, areas };

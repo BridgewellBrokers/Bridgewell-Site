@@ -27,7 +27,7 @@ const schema = [{
       <h1 class="h1" style="font-size:clamp(36px,5vw,56px);line-height:1.02">{d.title}</h1>
       <div class="byline">
         <img src={author.photo} alt="" width="44" height="44">
-        <span>By <a href={`/brokers/${author.slug}/`}>{author.name}</a></span><span>·</span><time datetime={d.date.toISOString().slice(0, 10)}>{date}</time>
+        <span>By <a href={`/brokers/${author.slug}/`}>{author.name}</a></span><time datetime={d.date.toISOString().slice(0, 10)}>{date}</time>
       </div>
       <Content />
       {d.sources && <div class="sources"><p class="eyebrow" style="color:var(--muted)">Sources</p><p style="font-size:15px;margin:0">{d.sources}</p></div>}

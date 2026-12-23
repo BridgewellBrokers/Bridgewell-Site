@@ -54,8 +54,8 @@ const schema = [
         <div class="byline">
           <img src={author.photo} alt="" width="44" height="44">
           <span>By <a href={`/brokers/${author.slug}/`}>{author.name}</a>, {author.title}</span>
-          {reviewer && <><span>·</span><span>Reviewed by {reviewer.name}</span></>}
-          <span>·</span><span>Updated <time datetime={d.updated.toISOString().slice(0, 10)}>{updated}</time></span>
+          {reviewer && <><span>Reviewed by {reviewer.name}</span></>}
+          <span>Updated <time datetime={d.updated.toISOString().slice(0, 10)}>{updated}</time></span>
         </div>
 
         <div class="answer">
@@ -86,7 +86,7 @@ const schema = [
 
         {d.story && (<>
           <h2 id="story">A deal from our files</h2>
-          <div class="story"><p class="label">DETAILS CHANGED TO PROTECT THE CLIENT</p><p>{d.story}</p></div>
+          <div class="story"><p class="label">Details changed to protect the client</p><p>{d.story}</p></div>
         </>)}
 
         {d.faq.length > 0 && (<>

@@ -24,7 +24,6 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
   <section class="wrap hero">
     <div class="split">
       <div class="main">
-        <p class="eyebrow">Business brokers · Dallas–Fort Worth</p>
         <h1 class="h1">Sell your North Texas business at a number both buyers and banks can defend.</h1>
         <p class="lede">We've started, bought and sold businesses ourselves. Now we sell yours: confidentially, to screened buyers, with no upfront fee. You pay only when it sells.</p>
         <div class="actions">
@@ -33,7 +32,7 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
         </div>
         <div class="proof">
           <span>12 companies owned<br>between our two brokers</span>
-          <span>International Business<br>Brokers Association member</span>
+          <span>Members of the International<br>Business Brokers Association</span>
           <span>No upfront fee.<br>Paid at closing.</span>
         </div>
       </div>
@@ -43,8 +42,8 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
         <ul>
           {INDUSTRIES.filter((i) => i.featured).map((i) => (
             <li>{live.has(i.slug)
-              ? <a href={`/guides/${i.slug}/`}><span>{i.name}</span><span>Guide →</span></a>
-              : <a href="/contact/"><span>{i.name}</span><span>Ask us →</span></a>}</li>
+              ? <a href={`/guides/${i.slug}/`}><span>{i.name}</span><span>Read the guide</span></a>
+              : <a href="/contact/"><span>{i.name}</span><span>Ask us</span></a>}</li>
           ))}
         </ul>
         <a href="/guides/" style="display:inline-block;margin-top:16px;font-family:var(--display);font-weight:600;font-size:15px">See all industries</a>
@@ -55,44 +54,44 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
   <BridgeBand />
 
   <section id="method" class="wrap section">
-    <p class="eyebrow">Our method</p>
     <h2 class="h2" style="max-width:900px">Three ways to value a business. We price at the highest.</h2>
-    <p class="lede" style="margin-top:20px">We value your business three ways, advertise near the highest number, and market to the buyer that number points to.</p>
-    <div class="method">
-      <div>
-        <p class="label">METHOD 1</p>
-        <h3>The owner-operator</h3>
-        <p>Buys a job. Pays about 1–1.5× what the business pays its owner.</p>
-        <p class="calc">$50k earnings × 1.5<br><strong>= $75k</strong></p>
-      </div>
-      <div>
-        <p class="label">METHOD 2</p>
-        <h3>The absentee investor</h3>
-        <p>Hires a manager and pays up to about 3× what's left.</p>
-        <p class="calc">Even at a generous 3× $50k<br><strong>= $150k</strong></p>
-      </div>
-      <div>
-        <p class="label">METHOD 3</p>
-        <h3>The industry insider</h3>
-        <p>Knows the industry and pays a share of revenue, because they can run it more efficiently.</p>
-        <p class="calc">$1M revenue × 35%<br><strong>= $350k</strong></p>
-      </div>
-      <div class="result">
-        <p class="label">THE RESULT</p>
-        <h3>Price at the highest. Market to that buyer.</h3>
-        <p>Illustrative example: a business does $1 million in revenue but earns its owner only $50,000. In its industry, businesses sell for about 35% of revenue. Earnings alone undersell it. An experienced operator who can fix the margins will pay for the revenue.</p>
-        <a href="/notes/three-ways-to-value-a-small-business/">How the three methods work →</a>
+    <p class="lede" style="margin-top:20px">Each kind of buyer pays for something different. We run the numbers all three ways, advertise near the highest, and market to the buyer that number points to.</p>
+    <div class="sheet">
+      <table class="sheet-t">
+        <caption>Example: a business with $1 million in revenue that pays its owner $50,000</caption>
+        <thead>
+          <tr><th scope="col"><span class="sr-only">Line</span></th><th scope="col">Owner-operator</th><th scope="col">Absentee investor</th><th scope="col">Industry insider</th></tr>
+        </thead>
+        <tbody>
+          <tr class="words-row"><th scope="row">Pays for</th><td class="words">A job</td><td class="words">Profit after a manager</td><td class="words">Revenue they can run better</td></tr>
+          <tr><th scope="row">Figure used</th><td>$50,000</td><td>$50,000</td><td>$1,000,000</td></tr>
+          <tr><th scope="row">Multiple</th><td>× 1.5</td><td>up to × 3</td><td>× 35%</td></tr>
+          <tr class="total"><th scope="row">Value</th><td>$75,000</td><td>$150,000</td><td class="win"><span>$350,000<svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 10 C110 0 40 4 14 24 C-6 40 16 70 80 74 C140 78 196 64 194 38 C192 18 160 8 120 9"/></svg></span></td></tr>
+        </tbody>
+      </table>
+      <dl class="sheet-m">
+        <p class="sheet-m-cap">Example: a business with $1 million in revenue that pays its owner $50,000</p>
+        <div><dt>Owner-operator</dt><dd><span class="calc">$50,000 × 1.5</span><span class="val">$75,000</span></dd></div>
+        <div><dt>Absentee investor</dt><dd><span class="calc">$50,000 × up to 3</span><span class="val">$150,000</span></dd></div>
+        <div><dt>Industry insider</dt><dd><span class="calc">$1,000,000 × 35%</span><span class="val win"><span>$350,000<svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 10 C110 0 40 4 14 24 C-6 40 16 70 80 74 C140 78 196 64 194 38 C192 18 160 8 120 9"/></svg></span></span></dd></div>
+      </dl>
+      <div class="sheet-foot">
+        <p><span class="sheet-pick">We'd list this one near $350,000</span> and go find someone already in the industry. Earnings alone would have sold it for a fraction of that.</p>
+        <a href="/notes/three-ways-to-value-a-small-business/">How the three methods work</a>
       </div>
     </div>
+    <script is:inline>
+      (function(){var el=document.querySelector('.sheet');if(!el||!('IntersectionObserver' in window)){el&&el.classList.add('seen');return;}
+      var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){el.classList.add('seen');io.disconnect();}},{threshold:.6});io.observe(el);})();
+    </script>
   </section>
 
   <section id="value" class="section-white">
     <div class="wrap section split">
       <div class="side">
-        <p class="eyebrow">Where a broker helps</p>
         <h2 class="h2">Anyone can find the multiple. The hard part is the number you multiply.</h2>
         <p style="margin:20px 0 0">Ask any chatbot and it will tell you what multiple your industry sells for. It can't tell you which earnings figure to apply it to, or whether that figure will survive a month of the buyer's due diligence. We give the whole playbook away on this site. You can sell a business yourself. Here is what we bring when you don't want to.</p>
-        <a href="/notes/what-a-broker-does-that-a-playbook-cant/" style="display:inline-block;margin-top:20px;font-family:var(--display);font-weight:600">What a broker does that a playbook can't →</a>
+        <a href="/notes/what-a-broker-does-that-a-playbook-cant/" style="display:inline-block;margin-top:20px;font-family:var(--display);font-weight:600">What a broker does that a playbook can't</a>
       </div>
       <ol class="main value-list">
         <li><h3>A price you can defend</h3><p>We find the add-backs your tax return hides early, before we set the price. Those findings often cover part of our fee. Sometimes they cover all of it.</p></li>
@@ -109,7 +108,7 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
     <div class="wrap section">
       <div class="head-row">
         <h2 class="h2" style="font-size:clamp(32px,4vw,44px)">How a sale actually goes</h2>
-        <p class="mono" style="margin:0;font-size:14px;color:var(--muted)">Typical listing to closing: about 6 months</p>
+        <p style="margin:0;font-size:17px;color:var(--muted)">Listing to closing usually takes about six months.</p>
       </div>
       <ol class="steps">
         <li><span class="n">01</span><h3>Valuation</h3><p>We value your business three ways, from your real books, and price at the highest the market will support.</p></li>
@@ -124,36 +123,34 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
   <section class="section-night">
     <div class="wrap section split">
       <div class="side">
-        <p class="eyebrow">From our deal files</p>
         <h2 class="h2">Why small business deals die</h2>
         <p style="margin:20px 0 0;color:var(--night-muted)">Real situations from our deals. Names and details changed, always.</p>
       </div>
-      <ol class="main killers">
-        <li><span class="n">01</span><div><h3>The landlord says no</h3><p>Some landlords demand a buyer worth $2M before they'll sign a lease. Check your lease before you list.</p></div></li>
-        <li><span class="n">02</span><div><h3>A government loan gets a vote</h3><p>A disaster loan can mean the lender must consent to the sale. Plan your exit around it.</p></div></li>
-        <li><span class="n">03</span><div><h3>The tax return undersells the business</h3><p>Years of maximized deductions can hide real earnings. We rebuild the true picture for buyers and banks.</p></div></li>
-        <li><span class="n">04</span><div><h3>The seller changes their mind</h3><p>Deciding why you're selling, before you list, is the best deal insurance there is.</p></div></li>
-        <li><span class="n">05</span><div><h3>Life happens mid-contract</h3><p>When an owner dies before closing, the business can go to probate. A succession plan protects your family and your buyer.</p></div></li>
-      </ol>
+      <ul class="main killers">
+        <li><h3>The landlord says no</h3><p>Some landlords demand a buyer worth $2 million before they'll sign a lease. Check your lease before you list.</p></li>
+        <li><h3>A government loan gets a vote</h3><p>A disaster loan can mean the lender must consent to the sale. Plan your exit around it.</p></li>
+        <li><h3>The tax return undersells the business</h3><p>Years of maximized deductions can hide real earnings. We rebuild the true picture for buyers and banks.</p></li>
+        <li><h3>The seller changes their mind</h3><p>Deciding why you're selling, before you list, is the best deal insurance there is.</p></li>
+        <li><h3>Life happens mid-contract</h3><p>When an owner dies before closing, the business can go to probate. A succession plan protects your family and your buyer.</p></li>
+      </ul>
     </div>
   </section>
 
   <section class="wrap section">
     <div class="head-row">
       <div>
-        <p class="eyebrow">The seller's playbook</p>
         <h2 class="h2" style="font-size:clamp(32px,4vw,44px)">We give the playbook away</h2>
       </div>
-      <a href="/notes/" style="font-family:var(--display);font-weight:700">All articles →</a>
+      <a href="/notes/" style="font-family:var(--display);font-weight:700">All articles</a>
     </div>
     <div class="articles">
       {notes.length
-        ? notes.map((n) => <a href={`/notes/${n.id}/`}><span class="meta">{n.data.topic} · {nameOf(n.data.author)}</span><span class="t">{n.data.title}</span></a>)
-        : planned.map((p) => <a href="/notes/"><span class="meta">{p.topic} · {p.author} · coming soon</span><span class="t">{p.title}</span></a>)}
+        ? notes.map((n) => <a href={`/notes/${n.id}/`}><span class="meta"><span>{n.data.topic}</span><span>{nameOf(n.data.author)}</span></span><span class="t">{n.data.title}</span></a>)
+        : planned.map((p) => <a href="/notes/"><span class="meta"><span>{p.topic}</span><span>Coming soon</span></span><span class="t">{p.title}</span></a>)}
     </div>
     <div class="tiles">
       <div class="tile">
-        <p class="eyebrow" style="margin:0">Deal Notes · by email</p>
+        <p class="eyebrow" style="margin:0">Deal Notes by email</p>
         <h3>New lessons from our deals, five minutes each.</h3>
         <form class="inline-form" method="post" action="/api/contact">
           <label for="nl-email" class="sr-only">Email address</label>
@@ -183,16 +180,16 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
               <h3>{b.name}</h3>
               <p class="role">{b.title}</p>
               <p>{b.short}</p>
-              <a href={`/brokers/${b.slug}/`}>More about {b.name.split(' ')[0]} →</a>
+              <a href={`/brokers/${b.slug}/`}>More about {b.name.split(' ')[0]}</a>
             </div>
           </div>
         ))}
       </div>
       <div class="quotes">
-        <blockquote class="big"><p>“[Rajesh T.'s full review: closed despite a difficult landlord and buyer]”</p><cite>Rajesh T. · former business owner</cite></blockquote>
+        <blockquote class="big"><p>“[Rajesh T.'s full review: closed despite a difficult landlord and buyer]”</p><cite>Rajesh T., former business owner</cite></blockquote>
         <div class="small">
-          <blockquote><p>“[Karen G.'s review: a quick, responsive sale]”</p><cite>Karen G. · former business owner</cite></blockquote>
-          <blockquote><p>“[Isaiah B.'s review: Brian helped him get a good deal]”</p><cite>Isaiah B. · business buyer</cite></blockquote>
+          <blockquote><p>“[Karen G.'s review: a quick, responsive sale]”</p><cite>Karen G., former business owner</cite></blockquote>
+          <blockquote><p>“[Isaiah B.'s review: Brian helped him get a good deal]”</p><cite>Isaiah B., business buyer</cite></blockquote>
         </div>
       </div>
     </div>
@@ -204,7 +201,7 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
         <h2 class="h2">Start with a confidential conversation.</h2>
         <p style="margin:20px 0 0;color:var(--green-tint)">No fee, no pressure, and nobody learns you're thinking about selling.</p>
         <div class="promise">
-          <p class="label">OUR PROMISE</p>
+          <p class="label">Our promise</p>
           <p>We never tell your story without your permission. Every example on this site is disguised or shared with consent.</p>
         </div>
         <p class="mono" style="margin:28px 0 0;font-size:15px;line-height:1.8">{SITE.phone && <>{SITE.phone}<br></>}<a href={`mailto:${SITE.email}`} style="color:#fff">{SITE.email}</a></p>

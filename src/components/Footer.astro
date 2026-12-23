@@ -6,12 +6,12 @@ import { SITE } from '../data/site.js';
     <p>
       {SITE.name}<br>
       {SITE.address.street && <>{SITE.address.street}, </>}{SITE.address.city}, {SITE.address.region} {SITE.address.postal}<br>
-      {SITE.phone && <><a href={`tel:${SITE.phone.replace(/[^\d+]/g, '')}`}>{SITE.phone}</a> · </>}<a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+      {SITE.phone && <><a href={`tel:${SITE.phone.replace(/[^\d+]/g, '')}`}>{SITE.phone}</a><br></>}<a href={`mailto:${SITE.email}`}>{SITE.email}</a>
     </p>
-    <p>
-      <a href="/sell/">Sell</a> · <a href="/buy/">Buy</a> · <a href="/valuation/">Valuation</a> · <a href="/guides/">Industry guides</a><br>
-      <a href="/notes/">Deal Notes</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a>
+    <p class="footer-links">
+      <a href="/sell/">Sell</a> <a href="/buy/">Buy</a> <a href="/valuation/">Valuation</a> <a href="/guides/">Industry guides</a>
+      <a href="/notes/">Deal Notes</a> <a href="/about/">About</a> <a href="/contact/">Contact</a>
     </p>
-    <p>IBBA member · M&amp;A Source<br>© {new Date().getFullYear()} {SITE.name}</p>
+    <p>Member, International Business Brokers Association<br>© {new Date().getFullYear()} {SITE.name}</p>
   </div>
 </footer>

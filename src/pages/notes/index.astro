@@ -7,11 +7,10 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
 ---
 <Base title="Deal Notes: lessons from real business sales" description="Lessons from business sales in Dallas–Fort Worth, written by Bridgewell's brokers. Details always changed to protect clients.">
   <section class="wrap section">
-    <p class="eyebrow">Deal Notes</p>
     <h1 class="h1" style="max-width:900px">Lessons from the deals we work</h1>
     <p class="lede" style="margin-top:24px">Short, practical notes on selling and buying a small business. Each one gives the playbook away and shows where a broker helps. Names and details are always changed to protect our clients.</p>
     {notes.length
-      ? <div class="articles">{notes.map((n) => <a href={`/notes/${n.id}/`}><span class="meta">{n.data.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })} · {n.data.topic} · {nameOf(n.data.author)}</span><span class="t">{n.data.title}</span></a>)}</div>
+      ? <div class="articles">{notes.map((n) => <a href={`/notes/${n.id}/`}><span class="meta"><span>{n.data.date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</span><span>{n.data.topic}</span><span>{nameOf(n.data.author)}</span></span><span class="t">{n.data.title}</span></a>)}</div>
       : <p style="margin-top:48px;font-family:var(--display);font-weight:600">The first Deal Note is on its way.</p>}
   </section>
 </Base>

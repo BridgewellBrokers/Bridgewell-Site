@@ -4,7 +4,6 @@ import { BROKERS } from '../data/site.js';
 ---
 <Base title="About Bridgewell Brokers" description="Bridgewell Brokers is a Dallas–Fort Worth business brokerage run by two brokers who have owned twelve companies between them. Confidential sales, screened buyers, no upfront fee.">
   <section class="wrap section">
-    <p class="eyebrow">About us</p>
     <h1 class="h1" style="max-width:900px">Brokers who have sat in your chair</h1>
     <p class="lede" style="margin-top:24px">Between us, we've owned twelve companies: started, bought with bank loans, and sold to private and corporate buyers. We know what it feels like to hand over something you built. We also know what buyers and banks need to see before they'll pay for it.</p>
     <div class="brokers">
@@ -15,7 +14,7 @@ import { BROKERS } from '../data/site.js';
             <h2 style="margin:0;font-family:var(--display);font-weight:800;font-size:28px">{b.name}</h2>
             <p class="role">{b.title}</p>
             <p>{b.short}</p>
-            <a href={`/brokers/${b.slug}/`}>Full bio →</a>
+            <a href={`/brokers/${b.slug}/`}>Full bio</a>
           </div>
         </div>
       ))}

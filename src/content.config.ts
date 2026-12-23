@@ -17,6 +17,7 @@ const guides = defineCollection({
     facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     story: z.string().optional(),     // a disguised deal story
+    brokerValue: z.string().optional(), // where a broker helps, specific to this industry
     sources: z.string().optional(),
     related: z.array(z.object({ label: z.string(), href: z.string() })).default([]),
   }),
@@ -32,6 +33,7 @@ const notes = defineCollection({
     date: z.coerce.date(),
     topic: z.string(),
     draft: z.boolean().default(true),
+    sources: z.string().optional(),
   }),
 });
 

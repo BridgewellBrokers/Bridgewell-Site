@@ -30,6 +30,7 @@ const schema = [{
         <span>By <a href={`/brokers/${author.slug}/`}>{author.name}</a></span><span>·</span><time datetime={d.date.toISOString().slice(0, 10)}>{date}</time>
       </div>
       <Content />
+      {d.sources && <div class="sources"><p class="eyebrow" style="color:var(--muted)">Sources</p><p style="font-size:15px;margin:0">{d.sources}</p></div>}
       <p class="sources">Details in this note are changed to protect our clients. <a href="/contact/">Talk to us confidentially</a>.</p>
     </article>
   </div>

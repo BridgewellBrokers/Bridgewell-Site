@@ -69,6 +69,11 @@ const schema = [
 
         <Content />
 
+        {d.brokerValue && (<>
+          <h2 id="broker">Where a broker helps</h2>
+          <p>{d.brokerValue}</p>
+        </>)}
+
         <h2 id="our-method">How we'd price yours</h2>
         <p>We value every business three ways and advertise near the highest result:</p>
         <ul>
@@ -89,7 +94,7 @@ const schema = [
           {d.faq.map((f) => <><h3>{f.q}</h3><p>{f.a}</p></>)}
         </>)}
 
-        {d.sources && <div class="sources"><p class="eyebrow" style="color:var(--muted)">Sources and notes</p><p style="font-size:15px;margin:0">{d.sources}</p></div>}
+        {d.sources && <div class="sources"><p class="eyebrow" style="color:var(--muted)">Sources</p><p style="font-size:15px;margin:0">{d.sources}</p></div>}
       </article>
 
       <aside class="side side-stack" style="align-self:flex-start">
@@ -97,6 +102,8 @@ const schema = [
           <p class="label">On this page</p>
           <div class="aside-links">
             {toc.map((h) => <a href={`#${h.slug}`} style="color:var(--ink);text-decoration:none">{h.text}</a>)}
+            {d.brokerValue && <a href="#broker" style="color:var(--ink);text-decoration:none">Where a broker helps</a>}
+            <a href="#our-method" style="color:var(--ink);text-decoration:none">How we'd price yours</a>
             {d.story && <a href="#story" style="color:var(--ink);text-decoration:none">A deal from our files</a>}
             {d.faq.length > 0 && <a href="#faq" style="color:var(--ink);text-decoration:none">Questions sellers ask</a>}
           </div>

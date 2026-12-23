@@ -1,38 +1,42 @@
 ---
 title: Who actually buys a small business, and what each buyer pays for
-description: The six kinds of buyers for a small business, what each one is really paying for, and why your buyer may not look like you expect.
+description: The six kinds of buyers for a small business, what each one pays for, and why your buyer may not look like you expect.
 author: brian-martin
 date: 2026-02-24
 topic: Buyers
 draft: true
 ---
 
-**The short answer:** Most small businesses are bought by one of six types of buyer: a passion buyer, an income-replacement buyer, a search fund, a strategic buyer, an individual investor or a private equity firm. Each values your business differently. Knowing which one you're dealing with shapes your price, your timeline and how you present the business.
+**The short answer:** Most small businesses sell to one of six kinds of buyer. They are passion buyers, income-replacement buyers, search funds, strategic buyers, individual investors and private equity firms. Each one values your business differently. Knowing which one you're talking to shapes your price, your timeline and how you present the business.
 
-A collector and a scrap yard will look at the same vintage car and see two different prices. Buyers look at businesses the same way.
+A car collector and a scrap yard will look at the same old car and see two different prices. Buyers look at businesses the same way.
 
-It's also worth remembering that your buyer is shopping in an active market. Businesses change hands every day, and a buyer doesn't need *your* business in order to buy *a* business. Understanding what each type wants is how you compete.
+Remember, too, that your buyer has choices. Businesses change hands every day. A buyer doesn't need *your* business to buy *a* business, so it helps to know what each type wants.
 
 ## Individual buyers
 
-**The passion buyer** wants the experience of ownership: a spouse returning to work, or someone turning a hobby into a career. They're the hardest buyers to find and the most likely to fall away once payroll and rent become real. I've learned to show them the difficult parts early, while their enthusiasm is strong enough to carry them through.
+**The passion buyer** wants the experience of owning a business. It might be a spouse going back to work, or someone turning a hobby into a career. These buyers are the hardest to find and the most likely to back out once payroll and rent feel real. I show them the hard parts early, while they're still excited enough to stay with it.
 
-**The income-replacement buyer** is the buyer I most enjoy working with. They've left a job, or lost one, and need the business to support their family from the first month. Upside matters less to them than predictable cash flow. They often invest their savings, and they'll pay a fair multiple for a smaller, owner-run business that clearly provides a living after the loan payment.
+**The income-replacement buyer** is the buyer I most enjoy working with. They've left a job, or lost one, and need the business to support their family right away. Steady cash flow matters more to them than growth. They often put in their savings. They'll pay a fair multiple for a smaller, owner-run business that clearly pays a living after the loan payment.
 
 ## Investment buyers
 
-**Search funds** are usually led by a recent business-school graduate backed by a group of investors, looking for one company to run. They can move quickly to an offer and just as quickly out of one, sometimes well into diligence, over an issue their investors flag late. Plan for a longer and less certain process.
+**Search funds** are usually led by a recent business-school graduate with a group of investors behind them. They're looking for one company to run. They can make an offer quickly and back out just as quickly, sometimes deep into the process, over an issue their investors raise late. Plan for a longer, less certain sale.
 
-**Strategic buyers** already operate in your industry. They're often the best fit for a business with strong revenue but thin profit, because they can fold your customers into their own operation. Their ceiling is roughly what it would cost them to win the same customers another way.
+**Strategic buyers** already work in your industry. They're often the best fit for a business with strong sales but thin profit, because they can add your customers to their own operation. They'll usually pay up to what it would cost them to win those customers some other way.
 
-**Individual investors** view a business as a financial asset. They'll pay the most for one that runs without the owner, which brokers call *absentee*, usually meaning the owner works five hours a week or less. If you're not there yet, getting there may be the single most valuable thing you can do before selling.
+**Individual investors** see a business as an investment. They pay the most for one that runs without the owner. Brokers call that *absentee*, which usually means the owner works five hours a week or less. If you're not there yet, getting there may be the most valuable thing you can do before you sell.
 
-**Private equity** generally starts looking above roughly $500,000 in annual profit. These buyers are well-funded, fast and disciplined, and they pay for results you've demonstrated, not for potential.
+**Private equity** firms usually start looking at about $500,000 in yearly profit. They have money, move fast and pay for results you've already shown, not for potential.
 
 ## What every buyer wants
 
-- **Predictability:** stable or growing revenue and profit. A business in decline is usually better improved before it's sold.
-- **Visibility:** clean, well-organized books. Personal expenses can be added back to earnings, but they should be easy to see. "Owner's cell phone" belongs on its own line, not inside "utilities."
-- **Financing:** nearly every buyer borrows. Someone with $1 million in cash typically uses it as a down payment on a much larger business rather than paying cash for a $1 million one.
+- **Predictability:** steady or growing sales and profit. If the business is shrinking, it's usually better to fix that first.
+- **Clear books:** personal expenses can be added back to profit, but they need to be easy to find. "Owner's cell phone" belongs on its own line, not inside "utilities."
+- **Financing:** nearly every buyer borrows. Someone with $1 million in cash will usually use it as a down payment on a bigger business.
 
-That last point surprises many sellers. The buyer for a million-dollar business is often not a wealthy peer but a capable manager with modest savings and some home equity, using a bank loan to buy a business and a future. Expect to sell to someone whose path looks different from yours.
+That last point surprises many sellers. The buyer for a $1 million business is often a capable manager with some savings and home equity. They use a bank loan to buy a business and a future. Expect to sell to someone whose path looks different from yours.
+
+## Where a broker helps
+
+Each buyer type needs a different story, and some aren't worth your time. A broker knows which buyers fit your business, screens out the ones who can't close, and tells the right story to the ones who can. That saves you months of meetings with people who were never going to buy.

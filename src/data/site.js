@@ -20,7 +20,7 @@ export const BROKERS = [
     short:
       'Started his first business at 17 and has since started, bought and sold eight companies. Former credit analyst at Enterprise’s fleet division, active Dallas–Fort Worth investor, University of North Texas alumnus.',
     bio: [
-      'Brian started his first business at 17. Since then he has started, bought and sold eight companies across a range of industries, so he has sat on both sides of the closing table as an owner.',
+      'Brian started his first business at 17. Since then he has started, bought and sold eight companies across a range of industries. He has sat on both sides of the closing table as an owner.',
       'Earlier in his career, he worked in credit analysis and accounting at Enterprise Rent-A-Car’s fleet division. He is an active investor in the Dallas–Fort Worth market and a University of North Texas alumnus.',
       'Brian is a member of the International Business Brokers Association (IBBA) and its M&A Source division.',
     ],
@@ -35,7 +35,7 @@ export const BROKERS = [
       'Has owned four companies, two bought with bank financing and two started from scratch, and sold them to private and corporate buyers. Former finance vice president and Dallas–Fort Worth commercial lender.',
     bio: [
       'Mike has owned four companies: two bought with Small Business Administration loans and two he started himself. He sold them to private and corporate buyers.',
-      'He served as Vice President of Finance at Oldcastle Building Envelope Group and earlier worked as a commercial lender in Dallas–Fort Worth, so he knows how banks look at a business before they lend on it.',
+      'He served as Vice President of Finance at Oldcastle Building Envelope Group. Earlier he was a commercial lender in Dallas–Fort Worth, so he knows how banks judge a business before they lend on it.',
       'Mike holds a finance degree from the University of North Texas.',
     ],
     knowsAbout: ['Small business financing', 'Small Business Administration loans', 'Buying a business', 'Corporate finance'],

@@ -7,30 +7,34 @@ topic: Buyers
 draft: true
 ---
 
-**The short answer:** Brokers receive far more inquiries than they have serious buyers, so they're trying to tell the two apart quickly. Follow up consistently, be specific about your finances, inquire on fewer listings with more conviction, and read what you're sent before asking questions. Those four habits will set you apart from most of a broker's inbox.
+**The short answer:** Brokers get far more inquiries than serious buyers, so they're trying to tell the two apart quickly. Follow up steadily, be specific about your money, inquire on fewer listings with more conviction, and read what you're sent before you ask questions. Those four habits will put you ahead of most buyers in a broker's inbox.
 
-Many first-time buyers spend weeks emailing brokers and hear very little back. Here is what that looks like from the broker's side.
+Many first-time buyers spend weeks emailing brokers and hear very little back. Here's what it looks like from the broker's side.
 
-For every listing, a broker hears from a long list of interested people, and only a few are ready and able to buy. Each new inquiry is a judgment call about which kind it is. These habits make the call easy.
+Every listing draws a long list of interested people. Only a few of them are ready and able to buy. Each new inquiry is a judgment call about which kind it is. These habits make that call easy.
 
 ## 1. Treat the search like a job
 
-Clicking "inquire" signals interest; it doesn't start a process. Keep a spreadsheet of every business you're considering and follow up until you get a clear yes or no. A phone call on two different days in the same week, plus a follow-up email, puts you ahead of most buyers.
+Clicking "inquire" shows interest. It doesn't start a process. Keep a spreadsheet of every business you're looking at, and follow up until you get a clear yes or no. Two phone calls on different days in the same week, plus an email, will put you ahead of most buyers.
 
-When a broker sends paperwork, complete it promptly. Some of that friction is deliberate. Buying a business is demanding, and the early steps show whether a buyer is ready for the rest.
+When a broker sends you paperwork, finish it quickly. Some of that paperwork is there on purpose. Buying a business is demanding, and the first steps show whether you're ready for the rest.
 
 ## 2. Be specific about your money
 
-"Enough" isn't an answer. Give a number, even a modest one. A broker can help a buyer who is candid, and can't help one who surprises the seller later with an offer that depends entirely on seller financing.
+"Enough" isn't an answer. Give a number, even a small one. A broker can help a buyer who is honest about money. A broker can't help one who later surprises the seller with an offer that depends entirely on the seller financing it.
 
-Remember that your down payment often needs to cover closing costs and fees too. If you're relying on investors outside your close friends and family, say so early.
+Remember that your down payment often has to cover closing costs and fees too. If you're relying on investors who aren't close friends or family, say so early.
 
 ## 3. Inquire with intention
 
-Spend some time with a listing before you inquire. Do you want to manage employees? Would you sleep well owning a restaurant with $12,000 a month in rent? Brokers notice buyers who inquire on everything, and it reads as a lack of conviction.
+Spend some time with a listing before you inquire. Do you want to manage employees? Would you sleep well owning a restaurant with $12,000 a month in rent? Brokers notice buyers who inquire on everything. It looks like a lack of conviction.
 
 ## 4. Read before you ask
 
-Read the information package before asking questions. Good questions show the work: "Will the seller be able to verify the advertised income?" is a good question. "Please verify all the income" belongs in due diligence, after an offer is accepted.
+Read the information package before you send questions. Good questions show you did. "Will the seller be able to show proof of the advertised income?" is a good question. "Please verify all the income" isn't. Checking the numbers comes later, after your offer is accepted.
 
-And if a small-business owner can't answer every question right away, that's normal. Sometimes it's an opportunity: an owner who has lost track of the details may be leaving room for the next owner to improve the business.
+If a small-business owner can't answer every question right away, that's normal. Sometimes it's an opportunity. An owner who has lost track of the details may be leaving room for the next owner to improve the business.
+
+## Where a broker helps
+
+From the buyer's side, a good broker is a filter you can trust. They've already checked whether the seller's numbers hold up, whether the lease will transfer and whether the price can be financed. A buyer who works well with a broker hears about good businesses first, often before they're advertised.

@@ -5,17 +5,18 @@ description: What smoke and vape shops sell for, how inventory is handled in the
 author: brian-martin
 updated: 2026-12-21
 draft: true
-shortAnswer: "Smoke and vape shops usually sell for about 2 times owner earnings, plus inventory. Inventory is typically counted and paid for separately at closing, at your cost. Buyers want clean sales records, a shop that's fully licensed and compliant, and a lease that will last. These shops tend to sell faster than most retail businesses."
+shortAnswer: "Smoke and vape shops usually sell for about 2 times owner earnings, plus inventory. Inventory is counted and paid for separately at closing, at your cost. Buyers want sales records they can check, a shop that's fully licensed and compliant, and a lease that will last. These shops tend to sell faster than most retail businesses."
 facts:
   - { label: Typical buyer, value: "Owner-operator or multi-store owner" }
   - { label: Median sale price, value: "$150,000 (national)" }
   - { label: Average multiple, value: "About 2× owner earnings, plus inventory" }
   - { label: Median time on market, value: "111 days" }
+brokerValue: "The price conversation in a smoke shop sale is usually really two: one for the business and one for the inventory. A broker keeps them separate, agrees on how and when stock will be counted, and can help a buyer line up financing for the inventory. A broker also knows which compliance questions buyers will ask, and prepares answers before they do."
 faq:
   - q: How is inventory handled?
-    a: "Usually separately from the business price. Inventory is counted shortly before closing and paid for at your cost. Some buyers finance it with a line of credit, which can make a deal easier to close."
+    a: "Usually separately from the business price. Inventory is counted shortly before closing and paid for at your cost. Some buyers finance it with a line of credit, which can make the deal easier to close."
   - q: What about changing regulations?
-    a: "Buyers will ask. Show that your licenses are current and your products comply with today's rules. A shop that depends heavily on products under regulatory pressure will draw more questions."
+    a: "Buyers will ask. Show that your licenses are current and your products meet today's rules. A shop that relies heavily on products under regulatory pressure will draw more questions."
   - q: What does it cost to sell?
     a: No upfront fee. Our fee is a percentage of the sale price, paid at closing. If it doesn't sell, you owe nothing.
 sources: "BizBuySell smoke shop valuation benchmarks, businesses sold 2021–2025: median sale price $150,000, average earnings multiple 1.98, median 111 days on market (retrieved December 2026)."
@@ -27,21 +28,21 @@ related:
 
 ## What smoke shop buyers look for
 
-- **Sales they can verify** through your point-of-sale system, bank deposits and tax returns.
-- **Gross margin by category,** since products vary widely in what they earn.
-- **Inventory:** what you carry, what it cost, and how quickly it sells. Slow, dated stock is a negotiating point.
+- **Sales they can check** against your register system, bank deposits and tax returns.
+- **Profit margin by product category,** since margins vary widely.
+- **Inventory:** what you carry, what it cost and how quickly it sells. Old, slow stock is a bargaining point.
 - **Licenses and compliance:** current permits and a clean record.
-- **The lease and location:** traffic, visibility and remaining term.
+- **The lease and location:** traffic, visibility and how long the lease runs.
 
 ## How a smoke shop is valued
 
-BizBuySell reports smoke shops selling for a median of $150,000, at an average of about 2 times owner earnings, after a median of 111 days on the market, faster than most retail businesses. That price generally covers the business itself. Inventory is usually added on top at cost.
+Smoke shops sell for a median of about $150,000 nationally. They average about 2 times owner earnings. They typically sell in under four months, faster than most retail businesses. That price usually covers the business itself. Inventory is added on top at cost.
 
-Separating the two keeps the conversation clean. The buyer pays a multiple for the earnings and a dollar-for-dollar price for the stock on the shelves.
+Keeping the two separate makes the deal simpler. The buyer pays a multiple for the earnings and pays dollar for dollar for the stock on the shelves.
 
 ## What kills smoke shop deals
 
-- **Unverifiable cash sales.** Buyers and lenders only pay for what they can trace.
-- **Disagreements over inventory.** Agree on how and when it will be counted before you sign.
-- **Licensing gaps** or compliance questions a buyer can't get comfortable with.
-- **A landlord who won't approve the buyer** or who restricts what can be sold in the space.
+- **Cash sales a buyer can't check.** Buyers and banks only pay for what they can trace.
+- **Arguments over inventory.** Agree in writing on how and when it will be counted.
+- **Gaps in licensing,** or compliance questions a buyer can't get comfortable with.
+- **A landlord who won't approve the buyer,** or who limits what can be sold in the space.

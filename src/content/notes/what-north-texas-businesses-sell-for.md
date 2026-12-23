@@ -1,50 +1,53 @@
 ---
 title: What North Texas businesses actually sell for
-description: Real sale prices, cash flow multiples and time to sell for small businesses in Dallas–Fort Worth, from reported closed deals, plus how to tell whether your business is sellable.
+description: Sale prices, multiples and time to sell for small businesses in Dallas–Fort Worth, plus a simple test for whether your business is sellable.
 author: brian-martin
 date: 2026-12-21
 topic: Valuation
 draft: true
+sources: "Dallas–Fort Worth figures: BizBuySell Insight Report data tables, Dallas–Fort Worth–Arlington closed transactions, full-year 2025. National figures: BizBuySell Q3 2026 Insight Report and BizBuySell 2025 Year in Review. Retrieved December 2026."
 ---
 
-**The short answer:** In 2025, the typical small business sold in Dallas–Fort Worth went for about $305,000, roughly 2.5 times what it paid its owner, after about four and a half months on the market. Most sales take around six months from listing to closing. A business is sellable when it can pay a new owner a living wage after the loan payment.
+**The short answer:** In 2025, the typical small business sold in Dallas–Fort Worth went for about $305,000. That's roughly 2.5 times what it paid its owner, after about four and a half months on the market. Most sales take around six months from listing to closing. A business is sellable if it can pay a new owner a living wage after the loan payment.
 
 ## The local numbers
 
-BizBuySell collects reported closed sales from brokers across the country. For the Dallas–Fort Worth–Arlington area in full-year 2025, it reported:
+Here's what reported small-business sales in Dallas–Fort Worth looked like in 2025:
 
 | Measure | Dallas–Fort Worth, 2025 |
 |---|---|
 | Reported sales | 328 |
 | Median sale price | $305,000 |
-| Median annual cash flow to the owner | $137,000 |
-| Average cash flow multiple | 2.54× |
+| Median yearly earnings to the owner | $137,000 |
+| Average earnings multiple | 2.54× |
 | Average sale price as a share of asking price | 98% |
 | Median days on market | 135 |
 
-"Cash flow" here means what the business pays its owner before the owner's salary and loan payments, often called seller's discretionary earnings.
+"Earnings" here means what the business pays its owner before the owner's salary and any loan payments.
 
-## The national picture in 2026
+## The national picture
 
-Nationally, BizBuySell's third-quarter 2026 report put the median sale price at $350,000 on median cash flow of about $156,000. Multiples varied widely by industry: restaurants averaged about 2.4 times cash flow, while manufacturers averaged about 3 times. Businesses priced above $1 million sold, on average, at full asking price, while smaller ones sold at about 94% of asking.
+Across the country, the median business sold in the third quarter of 2026 went for $350,000, on about $156,000 of yearly owner earnings. Multiples vary by industry. Restaurants averaged about 2.4 times earnings, while manufacturers averaged about 3 times. Businesses priced above $1 million sold at full asking price on average. Smaller ones sold at about 94% of asking.
 
-For all of 2025, the national average cash flow multiple was 2.61, and the median time to close was 170 days.
+For all of 2025, the national average multiple was 2.61, and the median sale took 170 days to close.
 
 ## What the averages don't show
 
-These figures only count businesses that sold. Plenty of listed businesses never do, and they aren't in the data. The averages also hide a wide range: a well-documented business with a stable team and a clean lease can sell well above the median multiple, while one that depends entirely on its owner may struggle to sell at all.
+These numbers only count businesses that sold. Many listed businesses never do, and they aren't in the data. The averages also hide a wide range. A business with clean books, a stable team and a solid lease can sell well above the median. One that depends entirely on its owner may not sell at all.
 
 ## How long it really takes
 
-Most of my sales take about six months from listing to closing. Even so, listing agreements are usually written for a year, because not every deal closes on schedule, and not every deal closes with the first buyer. A buyer's financing can stall, diligence can uncover something that needs fixing, or a buyer can simply walk. The extra time is there to absorb that.
+Most of our sales take about six months from listing to closing. Our listing agreements still run a year. Not every deal closes on schedule, and not every deal closes with the first buyer. Financing can stall, buyer review can turn up something to fix, or a buyer can walk away. The extra time covers that.
 
 ## Is your business sellable?
 
-The test I use is simple: **can the business pay a new owner a living wage after the loan payment?** Most buyers borrow to buy, so if the business can't cover the debt and still support the person running it, a buyer can't make the purchase work.
+Here's the test I use: **can the business pay a new owner a living wage after the loan payment?** Most buyers borrow to buy. If the business can't cover the loan and support the person running it, the purchase doesn't work for them.
 
-If it can't pass that test today, the business usually falls into one of two categories:
+If a business can't pass that test, it usually falls into one of two groups:
 
-- **An early-stage technology company without revenue.** That's a venture-capital conversation, and outside what I do.
-- **An asset sale.** The equipment, inventory or location has value even if the business's earnings don't. I'm glad to help with these, but often a broker's fee is hard to justify, and I'll tell you honestly when that's the case.
+- **A technology startup without revenue.** That's a conversation for venture investors, and it's outside what I do.
+- **An asset sale.** The equipment, inventory or location is worth something even if the earnings aren't. I'm glad to help with these. Often, though, a broker's fee is hard to justify, and I'll tell you when that's true.
 
-*Sources: [BizBuySell Insight Report data tables](https://www.bizbuysell.com/insight-report-data-tables), Dallas–Fort Worth–Arlington closed transactions, full-year 2025; [BizBuySell Q3 2026 Insight Report](https://www.bizbuysell.com/insight-report/); [BizBuySell 2025 Year in Review](https://www.bizbuysell.com/blog/2025-year-in-review/). Figures retrieved December 2026.*
+## Where a broker helps
+
+Averages tell you the range. They don't tell you where your business falls in it. A broker who has seen many deals close can tell early which of your strengths a buyer will pay for. They can also tell which weaknesses will cost you. That's the difference between an asking price and a price that holds up at closing.

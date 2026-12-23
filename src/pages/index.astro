@@ -33,7 +33,7 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
         </div>
         <div class="proof">
           <span>12 companies owned<br>between our two brokers</span>
-          <span>IBBA member ·<br>M&amp;A Source</span>
+          <span>International Business<br>Brokers Association member</span>
           <span>No upfront fee.<br>Paid at closing.</span>
         </div>
       </div>
@@ -57,7 +57,7 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
   <section id="method" class="wrap section">
     <p class="eyebrow">Our method</p>
     <h2 class="h2" style="max-width:900px">Three ways to value a business. We price at the highest.</h2>
-    <p class="lede" style="margin-top:20px">Most brokers value a business one way. We value yours three ways, advertise near the highest number, and go find the buyer that number points to.</p>
+    <p class="lede" style="margin-top:20px">We value your business three ways, advertise near the highest number, and market to the buyer that number points to.</p>
     <div class="method">
       <div>
         <p class="label">METHOD 1</p>
@@ -80,13 +80,32 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
       <div class="result">
         <p class="label">THE RESULT</p>
         <h3>Price at the highest. Market to that buyer.</h3>
-        <p>Illustrative example: a business doing $1 million in revenue but earning its owner only $50,000, in an industry where businesses sell for about 35% of revenue. Earnings alone undersell it. An experienced operator who can fix the margins will pay for the revenue.</p>
+        <p>Illustrative example: a business does $1 million in revenue but earns its owner only $50,000. In its industry, businesses sell for about 35% of revenue. Earnings alone undersell it. An experienced operator who can fix the margins will pay for the revenue.</p>
         <a href="/notes/three-ways-to-value-a-small-business/">How the three methods work →</a>
       </div>
     </div>
   </section>
 
-  <section class="section-white">
+  <section id="value" class="section-white">
+    <div class="wrap section split">
+      <div class="side">
+        <p class="eyebrow">Where a broker helps</p>
+        <h2 class="h2">Anyone can find the multiple. The hard part is the number you multiply.</h2>
+        <p style="margin:20px 0 0">Ask any chatbot and it will tell you what multiple your industry sells for. It can't tell you which earnings figure to apply it to, or whether that figure will survive a month of the buyer's due diligence. We give the whole playbook away on this site. You can sell a business yourself. Here is what we bring when you don't want to.</p>
+        <a href="/notes/what-a-broker-does-that-a-playbook-cant/" style="display:inline-block;margin-top:20px;font-family:var(--display);font-weight:600">What a broker does that a playbook can't →</a>
+      </div>
+      <ol class="main value-list">
+        <li><h3>A price you can defend</h3><p>We find the add-backs your tax return hides early, before we set the price. Those findings often cover part of our fee. Sometimes they cover all of it.</p></li>
+        <li><h3>A price a bank will finance</h3><p>If you want cash at closing, the buyer's lender has to see the loan payments covered. We price with that test in mind.</p></li>
+        <li><h3>A quiet sale</h3><p>Buyers sign a confidentiality agreement before they learn your name. They don't get to approach your staff without your consent.</p></li>
+        <li><h3>Terms that hold up</h3><p>We know which points are worth a fight, what's customary, and which terms can be rewritten so both sides win.</p></li>
+        <li><h3>The right buyer</h3><p>A good fit, with the money or financing in place, and ready to act.</p></li>
+        <li><h3>A steady hand through the middle</h3><p>Months of small setbacks wear sellers down. Tired sellers give away value just to be done. We carry that weight so you don't.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
     <div class="wrap section">
       <div class="head-row">
         <h2 class="h2" style="font-size:clamp(32px,4vw,44px)">How a sale actually goes</h2>
@@ -134,8 +153,8 @@ const nameOf = (slug) => BROKERS.find((b) => b.slug === slug)?.name ?? '';
     </div>
     <div class="tiles">
       <div class="tile">
-        <p class="eyebrow" style="margin:0">Deal Notes · every week</p>
-        <h3>One lesson from this week's deals, in five minutes.</h3>
+        <p class="eyebrow" style="margin:0">Deal Notes · by email</p>
+        <h3>New lessons from our deals, five minutes each.</h3>
         <form class="inline-form" method="post" action="/api/contact">
           <label for="nl-email" class="sr-only">Email address</label>
           <input id="nl-email" name="email" type="email" placeholder="you@business.com" required>

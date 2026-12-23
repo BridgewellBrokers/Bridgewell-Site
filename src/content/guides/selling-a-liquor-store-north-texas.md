@@ -5,15 +5,16 @@ description: What liquor stores sell for, how the permit and inventory are handl
 author: brian-martin
 updated: 2026-12-21
 draft: true
-shortAnswer: "Liquor stores have sold for over 3 times owner earnings in recent years, higher than most retail businesses, because sales are steady and the market is limited by permits and local rules. Inventory is usually counted and paid for separately at closing. The permit doesn't have to stop a sale: when the buyer purchases the company that holds it, the permit can stay in place with the buyer as the company's new manager."
+shortAnswer: "Liquor stores have sold for over 3 times owner earnings in recent years, more than most retail businesses. Sales are steady and permits limit competition. Inventory is usually counted and paid for separately at closing. The permit doesn't have to stop a sale. When the buyer purchases the company that holds it, the permit can stay in place, with the buyer as the company's new manager."
 facts:
   - { label: Typical buyer, value: "Owner-operator or multi-store owner" }
   - { label: Median sale price, value: "$420,000 (national, 2025)" }
   - { label: Typical multiple, value: "Over 3× owner earnings" }
-  - { label: Top deal killer, value: "Unverifiable cash sales" }
+  - { label: Top deal killer, value: "Cash sales a buyer can't check" }
+brokerValue: "Many owners assume a liquor permit can't change hands. It can, when the deal is set up correctly. A broker who has done it knows how to set up the sale so the permit stays with the company. A broker also times the paperwork with the closing, so the store runs without a gap."
 faq:
   - q: Does my permit transfer to the buyer?
-    a: "It can. A common approach is for the buyer to purchase the company that holds the permit and become its new manager, so the permit stays in place. The change still has to go through the Texas Alcoholic Beverage Commission and the buyer has to qualify, so plan the paperwork into the closing timeline. We've helped owners do this, and have done it ourselves."
+    a: "It can. A common approach is for the buyer to purchase the company that holds the permit and become its new manager. The permit stays in place. The change still goes through the Texas Alcoholic Beverage Commission, and the buyer has to qualify, so build the paperwork into the closing timeline. We've helped owners do this, and we've done it ourselves."
   - q: How is inventory handled?
     a: "Usually separately from the business price. It's counted shortly before closing and paid for at your cost."
   - q: What does it cost to sell?
@@ -28,20 +29,20 @@ related:
 ## What liquor store buyers look for
 
 - **Sales and margins** by category from the register system, matched to bank deposits and tax returns.
-- **Inventory:** level, mix and how quickly it turns.
-- **The lease:** term, rent and any restrictions on use.
-- **Location factors:** traffic, competition nearby and local rules on where stores can operate.
+- **Inventory:** how much you carry, the mix and how quickly it sells.
+- **The lease:** how long it runs, the rent and any limits on use.
+- **Location:** traffic, nearby competition and local rules on where stores can operate.
 - **Compliance history** with alcohol regulators.
 
 ## How a liquor store is valued
 
-BizBuySell reports the median liquor store sold in 2025 went for $420,000, and average earnings multiples ran above 3 from 2021 through 2023, higher than most retail categories. Stable sales, limited competition and a long lease keep multiples strong.
+The median liquor store sold in 2025 went for about $420,000 nationally. Average multiples ran above 3 times owner earnings from 2021 through 2023, higher than most retail businesses. Steady sales, limited competition and a long lease keep multiples strong.
 
 Inventory is usually priced separately at cost, which keeps the business price focused on earnings.
 
 ## What kills liquor store deals
 
-- **Permit paperwork left too late,** so the change of management isn't ready by closing.
-- **Unverifiable cash sales.**
-- **A short lease** or a landlord who won't approve the buyer.
-- **Disputes over inventory count** at closing. Agree on the method in writing.
+- **Cash sales a buyer can't check.**
+- **Permit paperwork left too late,** so the change of manager isn't ready by closing.
+- **A short lease,** or a landlord who won't approve the buyer.
+- **Disputes over the inventory count** at closing. Agree on the method in writing.

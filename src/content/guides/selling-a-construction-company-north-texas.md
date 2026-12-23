@@ -1,21 +1,22 @@
 ---
 title: Selling a construction company in North Texas
 industry: Construction company
-description: How construction companies are valued, why backlog, bonding and project risk shape price, and what North Texas buyers need to see before they make an offer.
+description: How construction companies are valued, why backlog, bonding and project risk shape the price, and what North Texas buyers need to see before making an offer.
 author: brian-martin
 updated: 2026-12-21
 draft: true
-shortAnswer: "Construction companies typically sell for about 2.5 times owner earnings. Because the work is project-based, buyers look past last year's profit to backlog, job-cost accuracy, bonding capacity and the people who estimate and run jobs. Companies with repeat customers, a strong project manager and clean financial reporting sell for the most."
+shortAnswer: "Construction companies typically sell for about 2.5 times owner earnings. Because the work comes in projects, buyers look past last year's profit. They want to see backlog, accurate job costing, bonding and the people who estimate and run jobs. Companies with repeat customers, a strong project manager and clean financial reports sell for the most."
 facts:
   - { label: Typical buyer, value: "Operator, competitor or investor" }
   - { label: Median owner earnings, value: "$323,174 (national)" }
   - { label: Average multiple, value: "About 2.6× owner earnings" }
-  - { label: Top deal killer, value: "Unreliable job costing" }
+  - { label: Top deal killer, value: "Job costing a buyer can't trust" }
+brokerValue: "Buyers lower their offers when they can't judge project risk. A broker gets your backlog, job costing and work-in-progress reports into a form buyers and banks can follow. A broker also sets terms for unfinished jobs and warranty work before they become a fight. That protects both the price and the closing date."
 faq:
-  - q: How do buyers handle jobs in progress at closing?
-    a: "They're usually addressed directly in the purchase agreement: who completes them, who collects the remaining payments, and how warranty work is handled. Clear work-in-progress reports make that negotiation much easier."
+  - q: How are unfinished jobs handled at closing?
+    a: "Usually in the purchase agreement: who finishes them, who collects the remaining payments and who handles warranty work. Clear work-in-progress reports make that much easier."
   - q: Does my bonding transfer?
-    a: "Not automatically. Bonding depends on the new owner's finances and track record, so bring your surety agent in early."
+    a: "Not automatically. Bonding depends on the new owner's finances and track record, so bring in your surety agent early."
   - q: What does it cost to sell?
     a: No upfront fee. Our fee is a percentage of the sale price, paid at closing. If it doesn't sell, you owe nothing.
 sources: "BizBuySell construction valuation benchmarks, businesses sold 2021–2025: median owner earnings $323,174, median revenue $1,509,665, average earnings multiple 2.60, middle half of sales 1.81–3.13× (retrieved December 2026)."
@@ -27,22 +28,22 @@ related:
 
 ## What construction buyers look for
 
-- **Backlog** of signed work, with expected margins.
-- **Job-cost history:** estimated versus actual on recent projects.
-- **Customers:** repeat clients, general contractors or developers, and concentration among them.
+- **Backlog:** signed work not yet done, with expected margins.
+- **Job costing history:** estimated versus actual costs on recent projects.
+- **Customers:** repeat clients, general contractors or developers, and how much each one accounts for.
 - **People:** estimators, project managers and superintendents, and whether they're staying.
-- **Bonding, licensing and insurance,** including claims history.
-- **Equipment** and any financing on it.
+- **Bonding, licensing and insurance,** including any claims.
+- **Equipment,** and any loans on it.
 
 ## How a construction company is valued
 
-BizBuySell reports construction companies selling at an average of about 2.6 times owner earnings, with the middle half of sales between 1.8 and 3.1 times. The typical company sold had about $1.5 million in revenue and earned its owner more than $320,000 a year.
+Construction companies sell for about 2.6 times owner earnings on average. Most sell for between 1.8 and 3.1 times. The typical company sold had about $1.5 million in revenue and earned its owner more than $320,000 a year.
 
-Buyers price risk carefully in construction. Reliable job costing, steady repeat customers and a project manager who can run work without you move a company toward the top of the range.
+Buyers price risk carefully in construction. Reliable job costing, repeat customers and a project manager who runs work without you all move a company toward the top of the range.
 
 ## What kills construction deals
 
 - **Job costing a buyer can't trust,** which makes profit look uncertain.
-- **A troubled project** discovered in diligence rather than disclosed up front.
-- **Key estimators or project managers leaving** during the sale.
-- **Concentration** in one builder or developer whose pipeline is slowing.
+- **A troubled project** that a buyer finds instead of hearing about from you.
+- **Estimators or project managers leaving** during the sale.
+- **Relying on one builder or developer** whose work is slowing.

@@ -11,7 +11,7 @@ facts:
   - { label: Typical price, value: "About 2–4× owner earnings for a single location" }
   - { label: Time to sell, value: "About 6 months" }
   - { label: Top deal killer, value: "Providers who leave" }
-brokerValue: "Medspa deals have more moving parts than most: provider agreements, the medical director, device financing and rules on who can own the clinical side. A broker who has worked both sides of medspa sales knows which of these will slow a deal. They get handled before a buyer finds them. A broker also keeps the sale away from your providers until the right moment, because losing one mid-sale is the fastest way to lose value."
+brokerValue: "Medspa deals have more moving parts than most: provider agreements, the medical director, device financing and rules on who can own the clinical side. A broker who has worked both sides of medspa sales knows which of these will slow a deal. A broker also keeps the sale away from your providers until the right moment, because losing one mid-sale is the fastest way to lose value."
 faq:
   - q: Will my staff find out I'm selling?
     a: "Not if the sale is run well. Public listings describe the business without naming it or its location. Buyers sign a confidentiality agreement for your business before they learn who you are, and tours can happen after hours."
@@ -55,6 +55,6 @@ A provider-owner can pay for the earnings because they'll do the clinical work t
 ## What kills medspa deals
 
 - **Providers leaving mid-sale.** Keep the sale confidential, and know what your provider agreements say before you list.
-- **The medical side of ownership.** Rules on who can own and supervise the clinical side affect who can buy and how the deal is set up. Bring in a healthcare attorney early.
+- **The medical side of ownership.** Rules on who can own and supervise the clinical side affect who can buy and how the deal is set up.
 - **Device debt.** Equipment loans left out of the price can surprise both sides at closing.
 - **Lease terms.** A short lease or a strict landlord can hold up the buyer's loan.

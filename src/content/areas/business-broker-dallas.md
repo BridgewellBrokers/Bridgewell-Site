@@ -8,8 +8,8 @@ shortAnswer: "We help Dallas owners sell businesses that pay their owner a livin
 cities: [Dallas, Dallas County, Richardson, Irving, Addison, Garland, Mesquite, Carrollton]
 industries: [selling-a-restaurant-north-texas, selling-a-medspa-north-texas, selling-an-hvac-business-north-texas, selling-a-cleaning-business-north-texas, selling-a-distribution-business-north-texas, selling-an-event-venue-north-texas]
 faq:
-  - q: Do I need to come to your office?
-    a: "No. We meet where it's convenient and quiet for you, often away from your business so staff don't wonder why a stranger is visiting. Our office is in Plano, a short drive from most of Dallas."
+  - q: Where do we meet?
+    a: "Wherever is convenient and quiet for you, often away from your business so staff don't wonder why a stranger is visiting."
   - q: Will buyers find out which business is for sale?
     a: "Not until they've been screened and signed a confidentiality agreement for your business. Listings describe the business without naming it or its street."
   - q: What does it cost to sell?

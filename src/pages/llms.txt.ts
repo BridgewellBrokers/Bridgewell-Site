@@ -12,7 +12,7 @@ export async function GET() {
   const body = [
     `# ${SITE.name}`,
     '',
-    `> Business brokers in Dallas–Fort Worth, Texas. We help owners sell small and mid-sized businesses confidentially, to screened buyers, at a price a bank will finance. No upfront fee; paid at closing. Office: ${SITE.address.street}, ${SITE.address.city}, ${SITE.address.region} ${SITE.address.postal}. Phone: ${SITE.phone}. Email: ${SITE.email}.`,
+    `> Business brokers in Dallas–Fort Worth, Texas. We help owners sell small and mid-sized businesses confidentially, to screened buyers, at a price a bank will finance. No upfront fee; paid at closing. Mailing address: ${SITE.address.street}, ${SITE.address.city}, ${SITE.address.region} ${SITE.address.postal}. Phone: ${SITE.phone}. Email: ${SITE.email}.`,
     '',
     'How we price a business: we value it three ways (as an owner-operator, an absentee investor and an industry insider would buy it) and advertise near the highest. Most sales take about six months; our agreements run one year.',
     '',

@@ -8,7 +8,7 @@ shortAnswer: "We help Fort Worth and Tarrant County owners sell businesses that 
 cities: [Fort Worth, Tarrant County, Arlington, Keller, Southlake, North Richland Hills, Mansfield, Weatherford]
 industries: [selling-an-auto-repair-shop-north-texas, selling-a-trucking-company-north-texas, selling-a-construction-company-north-texas, selling-a-manufacturing-business-north-texas, selling-a-plumbing-business-north-texas, selling-a-landscaping-business-north-texas]
 faq:
-  - q: Do you work this far west? Your office is in Plano.
+  - q: Do you work this far west? You're based in Plano.
     a: "Yes. We sell businesses across Dallas–Fort Worth and meet owners where it's convenient. Most of a sale happens by phone, email and a few in-person meetings."
   - q: Will a Dallas buyer want a Fort Worth business?
     a: "Sometimes, but an owner-operator usually wants a short drive. We market to buyers on both sides of the metro and screen early for whether they'll really run the business from here."

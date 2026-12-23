@@ -1,15 +1,15 @@
 ---
 title: Business broker in Plano, Frisco and McKinney
 place: Collin County
-description: Selling a business in Plano, Frisco, McKinney or Allen? Our office is in Plano. How we value it, handle franchise and landlord approvals, and close.
+description: Selling a business in Plano, Frisco, McKinney or Allen? We're based in Plano. How we value it, handle franchise and landlord approvals, and close.
 updated: 2026-12-23
 draft: true
-shortAnswer: "Our office is in Plano, and we help owners across Collin County sell businesses that pay their owner a living after the loan payment. We value each business three ways, advertise near the highest value and handle the franchise and landlord approvals that slow many suburban sales. Most sales take about six months. There's no upfront fee; we're paid at closing."
+shortAnswer: "We're based in Plano, and we help owners across Collin County sell businesses that pay their owner a living after the loan payment. We value each business three ways, advertise near the highest value and handle the franchise and landlord approvals that slow many suburban sales. Most sales take about six months. There's no upfront fee; we're paid at closing."
 cities: [Plano, Frisco, McKinney, Allen, Prosper, Celina, Wylie, Collin County]
 industries: [selling-a-medspa-north-texas, selling-an-iv-therapy-clinic-north-texas, selling-a-fitness-studio-north-texas, selling-a-salon-suite-business-north-texas, selling-a-coffee-shop-north-texas, selling-a-car-wash-north-texas]
 faq:
   - q: Can I meet you in person?
-    a: "Yes. Our office is at 7950 Legacy Drive in Plano. We're also glad to meet somewhere quieter, away from your business."
+    a: "Yes. We meet where it's convenient for you, usually somewhere quiet and away from your business so staff don't wonder who we are."
   - q: I'm a franchisee. Can you help?
     a: "Yes. We plan around the franchisor's approval, transfer fee and training requirements from the start, so the buyer's loan and the franchisor's timeline line up."
   - q: What does it cost to sell?

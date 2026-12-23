@@ -272,10 +272,10 @@ input, select, textarea, button { font: inherit; }
 /* Bridge section: why the Margaret Hunt Hill Bridge */
 .bridge { background: var(--night); color: var(--night-text); }
 .bridge-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 48px 72px; padding-top: 88px; padding-bottom: 88px; }
-.bridge-text { flex: 1 1 420px; max-width: 600px; }
+.bridge-text { flex: 1 1 380px; max-width: 520px; }
 .bridge-text .h2 { color: #fff; }
 .bridge-text p { margin: 20px 0 0; font-size: 19px; line-height: 1.65; color: var(--night-text); }
-.bridge-figure { flex: 0 1 420px; margin: 0; }
-.bridge-figure img, .bridge-figure svg { display: block; width: 100%; height: auto; aspect-ratio: 9 / 11; object-fit: cover; border: 1px solid var(--night-rule); }
+.bridge-figure { flex: 1 1 520px; margin: 0; }
+.bridge-figure img, .bridge-figure svg { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid var(--night-rule); }
 .bridge-figure figcaption { margin-top: 10px; font-family: var(--display); font-size: 13px; color: var(--night-muted); }
 @media (max-width: 720px) { .bridge-inner { padding-top: 64px; padding-bottom: 64px; } }

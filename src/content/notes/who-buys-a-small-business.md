@@ -4,7 +4,7 @@ description: The six kinds of buyers for a small business, what each one pays fo
 author: brian-martin
 date: 2026-02-24
 topic: Buyers
-draft: true
+draft: false
 ---
 
 **The short answer:** Most small businesses sell to one of six kinds of buyer. They are passion buyers, income-replacement buyers, search funds, strategic buyers, individual investors and private equity firms. Each one values your business differently. Knowing which one you're talking to shapes your price, your timeline and how you present the business.

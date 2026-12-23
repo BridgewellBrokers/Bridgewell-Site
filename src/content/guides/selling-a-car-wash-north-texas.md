@@ -4,7 +4,7 @@ industry: Car wash
 description: What car washes sell for, how express tunnels differ from self-serve sites, how real estate is handled, and what North Texas car wash buyers check first.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Car washes sell for some of the highest multiples on Main Street. Smaller washes average close to 5 times owner earnings, and express tunnels with strong membership programs sell for more. The real estate is usually valued separately from the business. Buyers focus on wash counts, membership revenue, equipment age and whether the site can run with a manager."
 facts:
   - { label: Typical buyer, value: "Investor or regional operator" }

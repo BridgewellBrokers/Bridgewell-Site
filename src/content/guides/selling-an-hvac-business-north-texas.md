@@ -4,7 +4,7 @@ industry: HVAC company
 description: What HVAC companies sell for, why service agreements and technicians drive the price, and what buyers, including larger investor-backed groups, look for.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "HVAC companies typically sell for about 2.5 to 3 times owner earnings. Well-run companies with managers in place also draw investors and larger groups that pay more. Buyers pay for maintenance agreements, licensed technicians who stay and an office that books and dispatches work without the owner. North Texas heat keeps demand steady, and buyers like that."
 facts:
   - { label: Typical buyer, value: "Investor, operator or larger HVAC group" }

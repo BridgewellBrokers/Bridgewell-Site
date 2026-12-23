@@ -4,7 +4,7 @@ industry: Liquor store
 description: What liquor stores sell for, how the permit and inventory are handled in a sale, and what North Texas buyers check before making an offer.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Liquor stores have sold for over 3 times owner earnings in recent years, more than most retail businesses. Sales are steady and permits limit competition. Inventory is usually counted and paid for separately at closing. The permit doesn't have to stop a sale. When the buyer purchases the company that holds it, the permit can stay in place, with the buyer as the company's new manager."
 facts:
   - { label: Typical buyer, value: "Owner-operator or multi-store owner" }

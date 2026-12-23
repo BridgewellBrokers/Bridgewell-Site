@@ -4,7 +4,7 @@ description: Six options for owners who want to sell or close a business with an
 author: brian-martin
 date: 2026-10-27
 topic: Debt
-draft: true
+draft: false
 sources: "COVID-era disaster loan payment relief: U.S. Small Business Administration, \"Manage your EIDL.\" Retrieved December 2026."
 ---
 

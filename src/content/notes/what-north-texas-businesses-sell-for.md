@@ -4,7 +4,7 @@ description: Sale prices, multiples and time to sell for small businesses in Dal
 author: brian-martin
 date: 2026-12-21
 topic: Valuation
-draft: true
+draft: false
 sources: "Dallas–Fort Worth figures: BizBuySell Insight Report data tables, Dallas–Fort Worth–Arlington closed transactions, full-year 2025. National figures: BizBuySell Q3 2026 Insight Report and BizBuySell 2025 Year in Review. Retrieved December 2026."
 ---
 

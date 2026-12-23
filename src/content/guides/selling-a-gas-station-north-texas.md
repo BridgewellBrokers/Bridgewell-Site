@@ -4,7 +4,7 @@ industry: Gas station or convenience store
 description: What gas stations and convenience stores sell for, why inside sales matter more than fuel, and how real estate, fuel contracts and inventory are handled.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Gas stations typically sell for about 3 to 4 times owner earnings. Convenience stores without fuel sell for closer to 2.5 times. Buyers focus on inside sales, where most of the profit is, plus the fuel supply contract, the condition of the tanks and the real estate. Inventory is usually counted and paid for separately at closing."
 facts:
   - { label: Typical buyer, value: "Owner-operator or multi-store owner" }

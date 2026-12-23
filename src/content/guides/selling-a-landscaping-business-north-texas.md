@@ -4,7 +4,7 @@ industry: Landscaping or lawn care
 description: What landscaping and lawn care companies sell for, why maintenance contracts and crews drive value, and what North Texas buyers check first.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Landscaping and lawn care companies typically sell for about 2.5 times owner earnings. Buyers pay most for recurring maintenance contracts, especially commercial ones, crew leaders who run jobs without the owner, and equipment in good shape. Install-only and one-time project work is worth less, because it has to be sold again every year."
 facts:
   - { label: Typical buyer, value: "Operator or competitor" }

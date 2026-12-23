@@ -4,7 +4,7 @@ industry: Manufacturing company
 description: What small manufacturing companies sell for, how customer concentration, equipment and key people affect value, and what buyers need to see.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Small manufacturing companies sell for about 3 times owner earnings on average, one of the steadiest multiples on Main Street. Buyers pay for a broad customer base, equipment in good condition, written processes and a team that runs production without the owner. Competitors and other strategic buyers are often interested and may pay more."
 facts:
   - { label: Typical buyer, value: "Operator, strategic buyer or investor" }

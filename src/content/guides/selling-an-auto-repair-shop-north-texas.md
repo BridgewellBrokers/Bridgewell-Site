@@ -4,7 +4,7 @@ industry: Auto repair shop
 description: What auto repair shops sell for, how technicians, customers and equipment affect value, and what North Texas buyers look for.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Auto repair shops typically sell for close to 3 times owner earnings. Buyers pay most for loyal customers, certified technicians who stay and a service writer who runs the front counter. A lasting lease or property matters too. A shop where the owner is the lead technician sells for less, unless there's a clear plan to replace that role."
 facts:
   - { label: Typical buyer, value: "Owner-operator or technician" }

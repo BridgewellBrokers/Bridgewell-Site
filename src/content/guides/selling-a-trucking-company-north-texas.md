@@ -4,7 +4,7 @@ industry: Trucking company
 description: What trucking companies sell for, how contracts, drivers and fleet condition affect value, and what North Texas buyers check first.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Trucking companies typically sell for about 3 times owner earnings. Buyers pay most for steady contracted freight across several customers, reliable drivers, a fleet in good condition and clean safety records. Because trucks are expensive, buyers and lenders also look closely at the equipment and the debt that will be paid off at closing."
 facts:
   - { label: Typical buyer, value: "Operator, competitor or investor" }

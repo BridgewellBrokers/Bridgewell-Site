@@ -4,7 +4,7 @@ description: A worked example of how a bank loan, a modest down payment and stea
 author: brian-martin
 date: 2026-01-13
 topic: Buying
-draft: true
+draft: false
 ---
 
 **The short answer:** When you buy a profitable small business with a loan, the business pays off its own debt while it pays you. Done well, a small down payment can grow several times over in five years. Real life is never as tidy as the example below, but this is why I started buying businesses and why I still believe in it.

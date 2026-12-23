@@ -4,7 +4,7 @@ description: Buying your first business? Why brokers don't return every inquiry,
 author: brian-martin
 date: 2026-09-01
 topic: Buyers
-draft: true
+draft: false
 ---
 
 **The short answer:** Brokers get far more inquiries than serious buyers, so they're trying to tell the two apart quickly. Follow up steadily, be specific about your money, inquire on fewer listings with more conviction, and read what you're sent before you ask questions. Those four habits will put you ahead of most buyers in a broker's inbox.

@@ -4,7 +4,7 @@ industry: Construction company
 description: How construction companies are valued, why backlog, bonding and project risk shape the price, and what North Texas buyers need to see before making an offer.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Construction companies typically sell for about 2.5 times owner earnings. Because the work comes in projects, buyers look past last year's profit. They want to see backlog, accurate job costing, bonding and the people who estimate and run jobs. Companies with repeat customers, a strong project manager and clean financial reports sell for the most."
 facts:
   - { label: Typical buyer, value: "Operator, competitor or investor" }

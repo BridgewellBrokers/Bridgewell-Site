@@ -4,7 +4,7 @@ description: How we value a small business as an owner-operator, an absentee inv
 author: brian-martin
 date: 2026-08-11
 topic: Valuation
-draft: true
+draft: false
 ---
 
 **The short answer:** We value every business three ways: as an owner-operator would, as an absentee investor would, and as an industry insider would. We advertise near the highest of the three. The method that produces that number also tells us who the buyer is likely to be, so we know where to look.

@@ -4,7 +4,7 @@ industry: Event venue
 description: How wedding and event venues in North Texas are valued and sold, how future bookings and deposits are handled at closing, and what buyers check first.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Event venues sell on their profit and their calendar. Buyers pay for steady bookings that don't depend on you, and they look closely at future events and the deposits customers have paid. Those deposits belong to the events, not to you, so they're settled at closing. Seller financing is common and can shorten the timeline."
 facts:
   - { label: Typical buyer, value: "Owner-operator or hands-off investor" }

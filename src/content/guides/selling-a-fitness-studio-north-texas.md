@@ -4,7 +4,7 @@ industry: Martial arts or fitness studio
 description: What martial arts schools, gyms and fitness studios sell for, why memberships and instructors drive the price, and what buyers check first.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Gyms and studios sell for about 2 to 2.5 times owner earnings. The biggest factor is whether members stay after you leave. Buyers pay for memberships on automatic billing, instructors who teach without you and a lease that will outlast the loan. A school built around the owner as head instructor sells for less unless there's a clear plan to hand off the classes."
 facts:
   - { label: Typical buyer, value: "Owner-operator or instructor" }

@@ -4,7 +4,7 @@ description: Price brings buyers in. Five other things decide whether the deal c
 author: brian-martin
 date: 2026-04-07
 topic: Selling
-draft: true
+draft: false
 ---
 
 **The short answer:** Price brings buyers in. Five other things decide whether a deal closes. You need a believable reason for selling, books a stranger can follow and a business you're clearly proud of. You also need a sale that stays quiet, and the patience to get through the scare almost every deal has.

@@ -4,7 +4,7 @@ industry: Electrical or mechanical contractor
 description: What electrical and mechanical contractors sell for, why backlog, licensing and customer mix drive value, and why these sales take longer.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Electrical and mechanical contractors typically sell for about 2.5 to 3 times owner earnings. They take longer to sell than most businesses, because buyers need to understand backlog, bonding and licensing first. The strongest companies mix service work with projects, have several licensed people and spread their work across many customers."
 facts:
   - { label: Typical buyer, value: "Operator, competitor or investor" }

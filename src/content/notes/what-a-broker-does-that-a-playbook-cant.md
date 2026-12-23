@@ -4,7 +4,7 @@ description: We give away our playbook for selling a business. Here's the part a
 author: brian-martin
 date: 2026-06-16
 topic: Selling
-draft: true
+draft: false
 ---
 
 **The short answer:** Finding a multiple is easy. The hard part is knowing which number to multiply. That number has to hold up after a month of buyer review and a bank's underwriting. A seasoned broker sees the whole sale before it starts. They know where it's likely to break and how to keep it moving.

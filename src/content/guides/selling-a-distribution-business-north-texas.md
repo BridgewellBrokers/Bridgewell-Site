@@ -4,7 +4,7 @@ industry: Wholesale or distribution company
 description: What wholesale, distribution and logistics companies sell for, why supplier and customer relationships drive value, and what buyers need to see.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Wholesale and distribution companies typically sell for close to 3 times owner earnings. Buyers pay for lasting supplier relationships, a broad customer base, good inventory control and a warehouse that's well used under a solid lease. In logistics businesses, buyers separate revenue that passes straight through to carriers from the fees you actually earn."
 facts:
   - { label: Typical buyer, value: "Operator, strategic buyer or investor" }

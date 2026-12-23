@@ -4,7 +4,7 @@ industry: IV therapy clinic
 description: How IV therapy and wellness clinics in North Texas are valued and sold, what buyers check first, and the medical and franchise issues that slow deals.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "IV therapy clinics sell much like medspas. The buyer is a clinician who wants to own a practice, or an investor who keeps a medical team in place. Buyers pay for profit that doesn't depend on you, a stable medical director and nursing staff, and repeat clients on memberships. Clinics that are still growing often sell closer to the value of their build-out and equipment than to a multiple of earnings."
 facts:
   - { label: Typical buyer, value: "Clinician-owner or investor" }

@@ -4,7 +4,7 @@ description: Why the profit on your tax return decides how much a buyer can borr
 author: brian-martin
 date: 2026-05-19
 topic: Valuation
-draft: true
+draft: false
 ---
 
 **The short answer:** Most buyers need a bank loan to buy a business. The bank lends based on the profit shown on your tax returns. If you've kept that profit low to save on taxes, you've also lowered what a buyer can pay. If you plan to sell in the next few years, start reporting your full profit now.

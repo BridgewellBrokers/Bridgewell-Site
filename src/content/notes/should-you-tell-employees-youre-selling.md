@@ -4,7 +4,7 @@ description: Why business owners should keep a sale confidential from employees,
 author: brian-martin
 date: 2026-07-14
 topic: Confidentiality
-draft: true
+draft: false
 ---
 
 **The short answer:** Not until the deal is done, or very nearly done. Employees who learn the business is for sale often start looking for other jobs. Losing key people in the middle of a sale can lower your price or end the deal. That's true of your most loyal people too.

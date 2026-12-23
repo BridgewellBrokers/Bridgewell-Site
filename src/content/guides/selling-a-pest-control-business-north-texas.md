@@ -4,7 +4,7 @@ industry: Pest control
 description: What pest control companies sell for, why recurring service plans make them attractive, and what North Texas buyers look for before making an offer.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Pest control is one of the most sought-after small service businesses, because so much of its revenue repeats. Smaller companies typically sell for about 2.3 to 2.9 times owner earnings. Larger, well-run ones draw interest from regional and national buyers. Buyers pay for customers on service plans, low cancellations, licensed technicians and clean records."
 facts:
   - { label: Typical buyer, value: "Operator or larger pest control group" }

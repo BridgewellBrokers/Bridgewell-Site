@@ -4,7 +4,7 @@ industry: Medspa
 description: How North Texas medspas are valued and sold, what buyers check first, typical multiples, and what kills deals.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "Most North Texas medspas sell to one of two buyers. One is a provider who wants to own a practice. The other is an investor who keeps a manager and clinical team in place. The price depends on what the business really earns, how much of that depends on you, and whether your providers and medical director stay. Most sales take about six months from listing to closing."
 facts:
   - { label: Typical buyer, value: "Provider-owner or investor" }

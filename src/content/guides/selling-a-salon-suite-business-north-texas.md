@@ -4,7 +4,7 @@ industry: Salon suites
 description: How salon suite businesses in North Texas are valued and sold, why the lease and occupancy matter most, and what buyers check first.
 author: brian-martin
 updated: 2026-12-21
-draft: true
+draft: false
 shortAnswer: "A salon suite business works more like a small real estate business than a salon. You rent private suites to independent stylists and other beauty professionals. Buyers pay for full suites, rent that arrives on time and a long, solid lease. Because it needs very little owner time, it draws investors looking for a business they don't have to run day to day."
 facts:
   - { label: Typical buyer, value: "Hands-off investor" }

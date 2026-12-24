@@ -145,9 +145,9 @@ input, select, textarea, button { font: inherit; }
 .broker a { display: inline-block; margin-top: 12px; font-family: var(--display); font-weight: 700; font-size: 15px; }
 .quotes { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--rule); }
 .quotes blockquote { margin: 0; }
-.quotes .big { flex: 2 1 480px; }
+.quotes .big { flex: 1 1 100%; max-width: 900px; }
 .quotes .big p { margin: 0; font-family: var(--display); font-weight: 600; font-size: 28px; line-height: 1.3; }
-.quotes .small { flex: 1 1 280px; display: flex; flex-direction: column; gap: 24px; }
+.quotes .small { flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 40px; }
 .quotes .small p { margin: 0; font-size: 17px; line-height: 1.5; }
 .quotes cite { display: block; margin-top: 10px; font-style: normal; font-family: var(--display); font-weight: 600; font-size: 14px; color: var(--muted); }
 
